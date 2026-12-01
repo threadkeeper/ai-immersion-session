@@ -27,7 +27,7 @@ Every topic in **Part A** opens with a **provocative question** (several with no
 | `11:40 – 12:30` | `50 min` | **Agentic Loop (Threadlight) \*** | Spec-driven agent delivery, Foundry Hosted Agents, evals & runtime controls | [Presentations](./presentations/README.md) |
 | `12:30 – 13:30` | `60 min` | **Lunch Break** | Networking & Q&A | — |
 | `13:30 – 14:15` | `45 min` | **Stream B · Microsoft Foundry IQ \*** | Zero-key Foundry Project, AI Search SOP KB, Fabric Federation, Multi-Agent & Guardrails | [Stream B: Foundry IQ](./stream-b-foundry-iq/README.md) |
-| `14:15 – 15:00` | `45 min` | **Stream C · GitHub Copilot vs Claude & Labs \*** | Copilot App & VS Code · MCPs & `.claude/skills/` · Neon vs Opus · 5-Slide Deck & Fabric Excel App | [Stream C: Copilot vs Claude](./stream-c-copilot-vs-claude/README.md) |
+| `14:15 – 15:00` | `45 min` | **Hands-On Labs \*** | Choose from all 3 available streams: **Stream A** (Fabric IQ), **Stream B** (Foundry IQ), or **Stream C** (GitHub Copilot vs Claude — MCPs, Skills, 5-Slide Deck & Fabric Excel App) | [Stream A](./stream-a-fabric-iq/README.md) · [Stream B](./stream-b-foundry-iq/README.md) · [Stream C](./stream-c-copilot-vs-claude/README.md) |
 
 ---
 

@@ -433,7 +433,7 @@ def build_presentation(
         "Stream A · Fabric IQ (40m): Ontology, Graph & Agents",
         "Agentic Loop / Threadlight * (50m): Pilot to Production",
         "Stream B · Foundry IQ * (45m): SOP KB & Multi-Agent",
-        "Stream C · Copilot vs Claude & Labs * (45m): MCPs & App",
+        "Hands-On Labs * (45m): Stream A, B, or C (Copilot vs Claude)",
     ]
     add_bullet_box(s1, 9.55, 1.45, 3.5, 4.7, overview_bullets, font_size=13)
     add_textbox(s1, 9.60, 6.25, 3.4, 0.55, f"Facilitators: {opening_partner}, {lead_speaker} & {co_speaker}", font_size=11.5, color=C_MUTED, bold=True)
@@ -460,7 +460,7 @@ def build_presentation(
         ("11:40 – 12:30", "50 min", "Agentic Loop (a.k.a. Threadlight) — Spec to Production Deep Dive *", co_speaker, False),
         ("12:30 – 13:30", "60 min", "Lunch Break", "All", True),
         ("13:30 – 14:15", "45 min", "Stream B · Microsoft Foundry IQ Live Demo (SOP KB, Multi-Agent & Guardrails) *", lead_speaker, False),
-        ("14:15 – 15:00", "45 min", "Stream C · GitHub Copilot (App & VS Code) vs Claude & Hands-On Labs *", f"{lead_speaker} & {co_speaker}", False),
+        ("14:15 – 15:00", "45 min", "Hands-On Labs (Choose: A · Fabric IQ | B · Foundry IQ | C · GitHub Copilot vs Claude) *", f"{lead_speaker} & {co_speaker}", False),
     ]
 
     # Table header
@@ -738,7 +738,7 @@ def build_presentation(
             ],
         ),
         (
-            "STREAM C · 14:15 (45m) *",
+            "HANDS-ON LABS · STREAM C · 14:15 *",
             "GitHub Copilot vs Claude",
             C_ORANGE,
             f"{lead_speaker} & {co_speaker}",
