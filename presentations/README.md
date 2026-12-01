@@ -22,6 +22,7 @@ uv run --with python-pptx --with pillow python presentations/build_deck.py
 
 # Facilitator deck with speaker names + private Golden Ticket QR code (stays local & gitignored!)
 uv run --with python-pptx --with "qrcode[pil]" --with pillow python presentations/build_deck.py `
+  --opening-partner "Opening Partner" `
   --lead-speaker "Lead Name" `
   --co-speaker "Co-Lead Name" `
   --golden-ticket-url "https://YOUR-PRIVATE-GOLDEN-TICKET-LINK"
@@ -34,7 +35,7 @@ uv run --with python-pptx --with "qrcode[pil]" --with pillow python presentation
 | Slide | Section | Topic | Click-to-Reveal? |
 |---|---|---|---|
 | **01** | Title | From "Break or Breach" to the Frontier Enterprise | No |
-| **02** | Schedule | Maximized 10:00–15:00 Agenda (All 3 Streams + Threadlight) | No |
+| **02** | Schedule | 10:00–15:00 Agenda (Opening · 30m Break · Fabric IQ · Threadlight \* · 60m Lunch · Foundry IQ \* · Labs \*) | No |
 | **03** | Opener | CrowdStrike "Break or Breach" Phase (Nov 2026) | Yes (Question → Bullets + Chart) |
 | **04** | IQ (1/4) | **Work IQ** — Collaboration & Work Activity Signals | Yes (Question → Bullets + Visual) |
 | **05** | IQ (2/4) | **Fabric IQ** — Unified Data, Ontology & Real-Time Ops | Yes (Question → Bullets + Visual) |

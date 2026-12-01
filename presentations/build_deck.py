@@ -389,6 +389,7 @@ def build_presentation(
     golden_ticket_url: str = "",
     lead_speaker: str = "Lead Facilitator",
     co_speaker: str = "Co-Facilitator",
+    opening_partner: str = "Opening Partner",
 ) -> None:
     prs = Presentation()
     prs.slide_width = Inches(13.333)
@@ -428,14 +429,14 @@ def build_presentation(
     # Right column clean visual summary
     add_textbox(s1, 9.60, 0.90, 3.4, 0.35, "TODAY'S SESSION (10:00 – 15:00)", font_size=11, color=C_BLUE, bold=True, font_name=FONT_TITLE)
     overview_bullets = [
-        "Frontier Conversation (30m): 4 IQs & 6 Frontier shifts",
-        "Stream A · Fabric IQ (45m): Ontology, Graph & Agents",
-        "Agentic Loop / Threadlight (55m): Pilot to Production",
-        "Stream B · Foundry IQ (55m): SOP KB & Multi-Agent",
-        "Stream C · Copilot vs Claude (55m): MCPs, Skills & App",
+        "Opening & Frontier Convo (30m): 4 IQs & 6 Frontier shifts",
+        "Stream A · Fabric IQ (40m): Ontology, Graph & Agents",
+        "Agentic Loop / Threadlight * (50m): Pilot to Production",
+        "Stream B · Foundry IQ * (45m): SOP KB & Multi-Agent",
+        "Stream C · Copilot vs Claude & Labs * (45m): MCPs & App",
     ]
     add_bullet_box(s1, 9.55, 1.45, 3.5, 4.7, overview_bullets, font_size=13)
-    add_textbox(s1, 9.60, 6.25, 3.4, 0.55, f"Facilitators: {lead_speaker} & {co_speaker}", font_size=11.5, color=C_MUTED, bold=True)
+    add_textbox(s1, 9.60, 6.25, 3.4, 0.55, f"Facilitators: {opening_partner}, {lead_speaker} & {co_speaker}", font_size=11.5, color=C_MUTED, bold=True)
     add_footer(s1, 1, total_pages)
     set_notes(s1, (
         "WELCOME (2 min): Establish the interactive ground rule immediately. "
@@ -444,22 +445,22 @@ def build_presentation(
     ))
 
     # =========================================================================
-    # SLIDE 2: OPTIMIZED 10:00 – 15:00 AGENDA (MAXIMIZING THREADLIGHT, FOUNDRY & GITHUB VS CLAUDE)
+    # SLIDE 2: 10:00 – 15:00 AGENDA (30m BREAK + 60m LUNCH, NO BREAK BEFORE LABS)
     # =========================================================================
     s2 = prs.slides.add_slide(prs.slide_layouts[6])
     set_white_bg(s2)
     add_rect(s2, 0, 0, 13.333, 0.07, C_BLUE, rounded=False)
     add_textbox(s2, 0.55, 0.26, 9.0, 0.28, "SESSION SCHEDULE  ·  10:00 – 15:00 (5 HOURS)", font_size=10, color=C_BLUE, bold=True, font_name=FONT_TITLE)
-    add_textbox(s2, 0.55, 0.52, 12.2, 0.55, "Agenda — Maximizing Live Demos & Hands-On Depth", font_size=26, color=C_TEXT, bold=True, font_name=FONT_TITLE)
+    add_textbox(s2, 0.55, 0.52, 12.2, 0.55, "Agenda — Interactive Conversation, Deep Dives & Live Labs", font_size=26, color=C_TEXT, bold=True, font_name=FONT_TITLE)
 
     agenda_rows = [
-        ("10:00 – 10:30", "30 min", "Part 1 · Frontier Conversation (Break or Breach · 4 IQs · 6 Frontier Topics)", lead_speaker, False),
-        ("10:30 – 11:15", "45 min", "Stream A · Microsoft Fabric IQ Deep Dive (Ontology, Graph, Data & Ops Agents)", lead_speaker, False),
-        ("11:15 – 11:45", "30 min", "Morning Break & Golden Ticket Check-In", "All", True),
-        ("11:45 – 12:40", "55 min", "Agentic Loop (a.k.a. Threadlight) — Spec to Production Deep Dive  ★ Maximized", co_speaker, False),
-        ("12:40 – 13:35", "55 min", "Stream B · Microsoft Foundry IQ Live Demo (SOP KB, Multi-Agent & Guardrails)  ★ Maximized", lead_speaker, False),
-        ("13:35 – 14:05", "30 min", "Lunch / Afternoon Break", "All", True),
-        ("14:05 – 15:00", "55 min", "Stream C · GitHub Copilot (App & VS Code) vs Claude (MCPs, Skills, Deck & Fabric App)  ★ Maximized", f"{lead_speaker} & {co_speaker}", False),
+        ("10:00 – 10:30", "30 min", "Part 1 · Opening & Frontier Conversation (Break or Breach · 4 IQs · 6 Frontier Topics)", f"{opening_partner} & {lead_speaker}", False),
+        ("10:30 – 11:00", "30 min", "Morning Break & Golden Ticket Check-In", "All", True),
+        ("11:00 – 11:40", "40 min", "Stream A · Microsoft Fabric IQ Deep Dive (Ontology, Graph, Data & Ops Agents)", lead_speaker, False),
+        ("11:40 – 12:30", "50 min", "Agentic Loop (a.k.a. Threadlight) — Spec to Production Deep Dive *", co_speaker, False),
+        ("12:30 – 13:30", "60 min", "Lunch Break", "All", True),
+        ("13:30 – 14:15", "45 min", "Stream B · Microsoft Foundry IQ Live Demo (SOP KB, Multi-Agent & Guardrails) *", lead_speaker, False),
+        ("14:15 – 15:00", "45 min", "Stream C · GitHub Copilot (App & VS Code) vs Claude & Hands-On Labs *", f"{lead_speaker} & {co_speaker}", False),
     ]
 
     # Table header
@@ -467,31 +468,32 @@ def build_presentation(
     add_rect(s2, 0.55, y_pos, 12.23, 0.44, C_BLUE, rounded=False)
     add_textbox(s2, 0.70, y_pos + 0.08, 1.7, 0.30, "TIME", 11, C_WHITE, True, FONT_TITLE)
     add_textbox(s2, 2.45, y_pos + 0.08, 1.0, 0.30, "DURATION", 11, C_WHITE, True, FONT_TITLE)
-    add_textbox(s2, 3.55, y_pos + 0.08, 7.1, 0.30, "SESSION BLOCK", 11, C_WHITE, True, FONT_TITLE)
-    add_textbox(s2, 10.75, y_pos + 0.08, 1.9, 0.30, "SPEAKER", 11, C_WHITE, True, FONT_TITLE)
+    add_textbox(s2, 3.55, y_pos + 0.08, 7.0, 0.30, "SESSION BLOCK", 11, C_WHITE, True, FONT_TITLE)
+    add_textbox(s2, 10.65, y_pos + 0.08, 2.0, 0.30, "SPEAKER", 11, C_WHITE, True, FONT_TITLE)
 
     for idx, (t_str, dur, topic, spk, is_brk) in enumerate(agenda_rows):
         ry = y_pos + 0.48 + idx * 0.68
-        row_bg = C_SURFACE if is_brk else (C_BLUE_TINT if "★" in topic else C_WHITE)
+        is_focus = topic.endswith("*")
+        row_bg = C_SURFACE if is_brk else (C_BLUE_TINT if is_focus else C_WHITE)
         add_rect(s2, 0.55, ry, 12.23, 0.62, row_bg, border_color=C_BORDER, border_pt=0.75, rounded=False)
-        if "★" in topic:
+        if is_focus:
             add_rect(s2, 0.55, ry, 0.07, 0.62, C_BLUE, rounded=False)
         txt_col = C_MUTED if is_brk else C_TEXT
         add_textbox(s2, 0.70, ry + 0.16, 1.7, 0.32, t_str, 12, C_BLUE_DARK if not is_brk else C_MUTED, True, FONT_TITLE)
         add_textbox(s2, 2.45, ry + 0.16, 1.0, 0.32, dur, 11.5, txt_col, False)
-        add_textbox(s2, 3.55, ry + 0.16, 7.1, 0.34, topic, 12.5, txt_col, not is_brk, FONT_TITLE if not is_brk else FONT_BODY)
-        add_textbox(s2, 10.75, ry + 0.16, 1.9, 0.32, spk, 12, C_BLUE if not is_brk else C_MUTED, not is_brk, FONT_TITLE)
+        add_textbox(s2, 3.55, ry + 0.16, 7.0, 0.34, topic, 12.5, txt_col, not is_brk, FONT_TITLE if not is_brk else FONT_BODY)
+        add_textbox(s2, 10.65, ry + 0.16, 2.0, 0.32, spk, 12, C_BLUE if not is_brk else C_MUTED, not is_brk, FONT_TITLE)
 
     add_textbox(
         s2, 0.55, 6.62, 12.2, 0.34,
-        "★ Extra 30 minutes allocated (+10 min each) to maximize Threadlight / Agentic Loop, Foundry IQ Demo, and GitHub Copilot vs Claude.",
+        "* Core deep-dive & hands-on focus sessions (runs straight from Foundry IQ into Hands-On Labs with no afternoon break).",
         font_size=11, color=C_MUTED
     )
     add_footer(s2, 2, total_pages)
     set_notes(s2, (
-        "AGENDA NOTES: Baseline blocks summed to 4h 30m across the 10:00–15:00 window, giving +10 extra minutes each "
-        "to Threadlight/Agentic Loop (55m), Foundry IQ Live Demo (55m), and GitHub Copilot vs Claude (55m). "
-        "Remind attendees they can redeem their GitHub Golden Ticket during the 11:15 break."
+        "AGENDA NOTES: 10:00–10:30 Opening & Frontier Conversation, then straight into a 30-min break (10:30–11:00) so attendees can grab coffee & redeem Golden Tickets. "
+        "11:00–12:30 Fabric IQ (40m) followed directly by Agentic Loop / Threadlight (50m), then a full 60-min lunch (12:30–13:30). "
+        "13:30–15:00 Foundry IQ Live Demo (45m) straight into GitHub Copilot vs Claude & Hands-On Labs (45m) with no break in between."
     ))
 
     # =========================================================================
@@ -499,7 +501,7 @@ def build_presentation(
     # =========================================================================
     add_interactive_slide(
         prs, 3, total_pages,
-        section_label=f"Opening Provocation  ·  {lead_speaker}",
+        section_label=f"Opening Provocation  ·  {opening_partner} & {lead_speaker}",
         title="Entering the “Break or Breach” Era",
         question_tag="No Right Answer · Opening Debate",
         question_text="When AI finds a critical zero-day tonight, do you patch at machine speed and risk breaking production—or wait for change control and risk a 3-hour breach?",
@@ -693,11 +695,11 @@ def build_presentation(
             "Spec-driven skills: Guides Copilot from business process → Foundry Hosted Agent",
             "Reflective Agentic Loop: Production traces → rubrics → Agent Optimizer diffs",
             "Production-grade Day 1: Entra Agent ID, telemetry, rollback & Agent 365 built in",
-            f"Full 55-min Deep Dive at 11:45: Live walkthrough led by {co_speaker}",
+            f"Full 50-min Deep Dive at 11:40: Live walkthrough led by {co_speaker}",
         ],
         image_filename="threadlight_workspace.png",
         image_caption="Threadlight / Agentic Loop — Governed Foundry Agent Delivery Workspace",
-        speaker_notes=f"Close the 30-min Frontier Conversation here and tee up {co_speaker}'s dedicated 55-minute Agentic Loop (Threadlight) deep dive at 11:45!",
+        speaker_notes=f"Close the 30-min Opening & Frontier Conversation here, break for 30 minutes (10:30–11:00), and tee up Fabric IQ (11:00) followed by {co_speaker}'s dedicated 50-minute Agentic Loop (Threadlight) deep dive at 11:40!",
         accent_color=C_TEAL,
     )
 
@@ -712,7 +714,7 @@ def build_presentation(
 
     streams = [
         (
-            "STREAM A · 10:30 (45m)",
+            "STREAM A · 11:00 (40m)",
             "Microsoft Fabric IQ",
             C_TEAL,
             lead_speaker,
@@ -724,7 +726,7 @@ def build_presentation(
             ],
         ),
         (
-            "STREAM B · 12:40 (55m)",
+            "STREAM B · 13:30 (45m) *",
             "Microsoft Foundry IQ",
             C_PURPLE,
             lead_speaker,
@@ -736,7 +738,7 @@ def build_presentation(
             ],
         ),
         (
-            "STREAM C · 14:05 (55m)",
+            "STREAM C · 14:15 (45m) *",
             "GitHub Copilot vs Claude",
             C_ORANGE,
             f"{lead_speaker} & {co_speaker}",
@@ -862,6 +864,7 @@ if __name__ == "__main__":
     parser.add_argument("--golden-ticket-url", default="", help="Optional private GitHub Golden Ticket URL (embedded with QR code on Slide 15; local gitignored PPTX only)")
     parser.add_argument("--lead-speaker", default="Lead Facilitator", help="Primary speaker name for local facilitator deck")
     parser.add_argument("--co-speaker", default="Co-Facilitator", help="Co-facilitator name for Agentic Loop / Threadlight & Stream C")
+    parser.add_argument("--opening-partner", default="Opening Partner", help="Co-presenter for Opening & Frontier Conversation")
     parser.add_argument("--output", default=str(Path(__file__).resolve().parent / "Contoso-Pharma-AI-Immersion-Frontier-Session.pptx"))
     args = parser.parse_args()
     build_presentation(
@@ -869,4 +872,5 @@ if __name__ == "__main__":
         golden_ticket_url=args.golden_ticket_url,
         lead_speaker=args.lead_speaker,
         co_speaker=args.co_speaker,
+        opening_partner=args.opening_partner,
     )
