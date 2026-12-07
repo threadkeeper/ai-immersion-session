@@ -1,13 +1,12 @@
 # Presentations — Contoso Pharma AI Immersion Session
 
-This folder contains the reproducible Python generator for the **15-slide corporate Microsoft-style interactive deck** (`10:00 – 15:00` full immersion schedule).
+This folder contains the reproducible Python generator for the **17-slide corporate Microsoft-style interactive deck** (`10:00 – 15:00` full immersion schedule for IT / Group Tech decision-makers, covering 5 live tech demos + 3-page Commercial, Licensing & FY27 Cost Levers One-Sheets) plus the L300 Fabric IQ & Foundry IQ live demo walkthrough guides.
 
 ## Design Highlights
 
-- **Corporate Microsoft Fluent Light Theme:** Crisp white canvas, `#0078D4` Microsoft Blue, `#242424` charcoal typography, subtle `#F3F2F1` cards, Segoe UI.
-- **Bullet Points Only:** Zero dense paragraphs or fine print—4 concise bullets per topic paired with a dedicated product visual or diagram.
-- **Click-to-Reveal PowerPoint Animations:** Every discussion slide opens with **only the Heading + Discussion Question** visible. Click **Next** once to reveal the bullet points and visual together!
-- **All 3 Hands-On Streams Included:** Covers Stream A (Fabric IQ), Stream B (Foundry IQ), Stream C (GitHub Copilot vs Claude), and the dedicated Agentic Loop (Threadlight) deep dive.
+- **Modern Microsoft Azure Editorial Theme:** Crisp white canvas, `#0F172A` navy ink, `#0078D4` Azure Blue, `#F5F7FA` subtle surfaces, flat hairline borders (zero drop shadows), Segoe UI.
+- **Problem-First Click-to-Reveal:** Every discussion slide opens with **only the real-world IT leadership challenge and plain-English scenario question** (zero product spoilers). Click **Next** once to reveal the Microsoft Solution banner, 4 practical bullets, and a uniform hand-drawn editorial ink-trace illustration.
+- **CIO & Group Tech Gatekeeper Focus:** Centers on Cost Management, Governance, Flexibility & Security — including **2 spaced-out Azure SRE Agent scenarios** (Kubernetes outage to exact code line + silent $20/day Log Analytics TTL drift) and a **3-page Commercial, Licensing & FY27 Cost Levers Reference** (AI Flex Plan vs. UBB, License Tiers & Indicative Pricing, and FY27 Enterprise Cost Levers & Cutoff Dates).
 
 ## Walkthrough Guides (PDFs — Fabric IQ & Foundry IQ L300 Flow)
 
@@ -25,44 +24,47 @@ This folder contains the reproducible Python generator for the **15-slide corpor
 
 ## Files (Interactive Slide Deck)
 
-- **[`build_deck.py`](./build_deck.py)** — Reproducible `python-pptx` generator with OOXML click-to-reveal animations, fitted visuals, and embedded **Facilitator Speaker Notes** on every slide.
-- **`Contoso-Pharma-AI-Immersion-Frontier-Session.pptx`** & **`assets/`** *(both gitignored)* — Generated locally so facilitators can safely embed speaker names, local product visuals, and a private GitHub Golden Ticket QR code on Slide 15 without exposing private info in the public repository.
+- **[`build_deck.py`](./build_deck.py)** — Reproducible `python-pptx` generator with OOXML click-to-reveal animations, fitted editorial ink-trace visuals, and embedded **Facilitator Speaker Notes** on every slide.
+- **`Contoso-Pharma-AI-Immersion-Frontier-Session.pptx`** & **`assets/`** *(both gitignored)* — Generated locally so facilitators can safely embed speaker names and local editorial visuals without exposing private info in the public repository.
 
 ### Generate Locally
 
 ```powershell
 # Clean generic deck
-uv run --with python-pptx --with pillow python presentations/build_deck.py
+python presentations/build_deck.py
 
-# Facilitator deck with speaker names + private Golden Ticket QR code (stays local & gitignored!)
-uv run --with python-pptx --with "qrcode[pil]" --with pillow python presentations/build_deck.py `
+# Facilitator deck with speaker names (stays local & gitignored!)
+python presentations/build_deck.py `
   --opening-partner "Opening Partner" `
   --lead-speaker "Lead Name" `
-  --co-speaker "Co-Lead Name" `
-  --golden-ticket-url "https://YOUR-PRIVATE-GOLDEN-TICKET-LINK"
+  --security-speaker "Security Lead" `
+  --copilot-speaker "Copilot Lead" `
+  --co-speaker "Co-Lead Name"
 ```
 
 ---
 
-## Deck Blueprint (15 Slides · 10:00 – 15:00)
+## Deck Blueprint (17 Slides · 10:00 – 15:00)
 
 | Slide | Section | Topic | Click-to-Reveal? |
 |---|---|---|---|
 | **01** | Title | From "Break or Breach" to the Frontier Enterprise | No |
-| **02** | Schedule | 10:00–15:00 Agenda (Opening · 30m Break · Fabric IQ · Threadlight \* · 60m Lunch · Foundry IQ \* · Labs \*) | No |
-| **03** | Opener | CrowdStrike "Break or Breach" Phase (Nov 2026) | Yes (Question → Bullets + Chart) |
-| **04** | IQ (1/4) | **Work IQ** — Collaboration & Work Activity Signals | Yes (Question → Bullets + Visual) |
-| **05** | IQ (2/4) | **Fabric IQ** — Unified Data, Ontology & Real-Time Ops | Yes (Question → Bullets + Visual) |
-| **06** | IQ (3/4) | **Foundry IQ** — Governed Knowledge Bases & Retrieval | Yes (Question → Bullets + Visual) |
-| **07** | IQ (4/4) | **Web IQ** — Live Grounded External Signals via MCP | Yes (Question → Bullets + Visual) |
-| **08** | Frontier (1/6) | **Autopilot** — Cloud-Hosted Digital Teammate | Yes (Question → Bullets + Visual) |
-| **09** | Frontier (2/6) | **Agent 365 Business Analytics** — AI Observability & FinOps | Yes (Question → Bullets + Visual) |
-| **10** | Frontier (3/6) | **Project Perception** — Red/Blue/Green & Guardian Agents | Yes (Question → Bullets + Visual) |
-| **11** | Frontier (4/6) | **GitHub Copilot Fusion & Review Agent** — Multi-Model | Yes (Question → Bullets + Visual) |
-| **12** | Frontier (5/6) | **Azure SRE Agent** — Teams Teammate, A2A & Multi-Cloud | Yes (Question → Bullets + Visual) |
-| **13** | Frontier (6/6) | **Agentic Loop (a.k.a. Threadlight)** — Pilot to Production | Yes (Question → Bullets + Visual) |
-| **14** | Hands-On | **All 3 Streams Overview** (Fabric IQ · Foundry IQ · Copilot vs Claude) | No |
-| **15** | Launch | **Hands-On Launch & GitHub Golden Ticket QR Code** | No |
+| **02** | Schedule | 10:00–15:00 Agenda (60m Opening · 30m Break · Agent 365 Control Plane & Perception · Fabric IQ · 60m Lunch · AI Flex Plan & Agent 365 FinOps · Threadlight & Citadel · Foundry IQ) | No |
+| **03** | Challenge | Defending at Machine Speed: The "Break or Breach" Dilemma | Yes (Challenge → Threat Reality + Sketch) |
+| **04** | Challenge | Resolving Complex Cloud & Kubernetes Outages Faster | Yes (Challenge → Azure SRE Agent + Sketch) |
+| **05** | Challenge | Preventing Data Oversharing Across Workplace AI | Yes (Challenge → Work IQ & Purview + Sketch) |
+| **06** | Challenge | Unifying Operational Truth Across Siloed Enterprise Systems | Yes (Challenge → Fabric IQ & Ontology + Sketch) |
+| **07** | Challenge | Enforcing Safety & Audit Checks Before Deploying AI on SOPs | Yes (Challenge → Foundry IQ & AI Search + Sketch) |
+| **08** | Challenge | Blending Live External Web Info Without Data Leaks | Yes (Challenge → Web IQ via MCP + Sketch) |
+| **09** | Challenge | Governing Autonomous Agents Like Digital Employees | Yes (Challenge → Copilot Autopilot & Entra ID + Sketch) |
+| **10** | Challenge | Setting Hard AI Spend Caps, Flexible Budgets & Proving ROI | Yes (Challenge → AI Flex & Agent 365 FinOps + Sketch) |
+| **11** | Challenge | Detecting & Stopping Silent Cloud Bill Creep | Yes (Challenge → Azure Cost % Alerts & SRE Agent + Sketch) |
+| **12** | Challenge | Controlling Multi-Vendor Agent Sprawl & Scaling SOC Output | Yes (Challenge → Agent 365 & Perception + Sketch) |
+| **13** | Challenge | Consolidating Multi-Model AI Demand & Cutting Spend | Yes (Challenge → GitHub Copilot Fusion + Sketch) |
+| **14** | Challenge | Managing Individual Project Token Budgets and Throttling | Yes (Challenge → Threadlight & Citadel + Sketch) |
+| **15** | One-Sheet (1/3) | **Commercial Model** — Covered by AI Flex Plan (MCA-E) vs. UBB (PAYG), F-SKU & Fixed USL | No |
+| **16** | One-Sheet (2/3) | **Licensing Tiers & Indicative Pricing** — E5/E7, Agent 365, Perception, Studio, Foundry/Threadlight, Citadel, SRE & GitHub | No |
+| **17** | One-Sheet (3/3) | **FY27 Enterprise Cost Levers, Funded Delivery & Key Cutoff Dates** — MACC/ACD, E7, FastTrack, Vouchers, Guardrails & Dec 2026–Jun 2027 Timeline | No |
 
 ---
 

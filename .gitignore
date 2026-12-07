@@ -22,12 +22,16 @@ env/
 .pytest_cache/
 .ipynb_checkpoints/
 
-# Presentation decks, private facilitator PDFs & downloaded local media assets (never pushed publicly)
+# Presentation decks, private/customer PDFs, internal review notes & downloaded local media assets (never pushed publicly)
 *.pptx
 presentations/*.pptx
+presentations/*.pdf
+!presentations/Microsoft-IQ-Live-Demo-Walkthrough-Guide.pdf
 presentations/INTERNAL-*.pdf
 presentations/*Facilitator*.pdf
 presentations/assets/
+review.md
+ms-ai-cost-levers-fy27-report.md
 
 # Logs & temp
 *.log

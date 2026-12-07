@@ -58,10 +58,10 @@ Use this checklist to prepare your hackathon tenant, live demos, GitHub Copilot 
 
 ---
 
-## 3. GitHub Copilot Licensing (GitHub Golden Ticket)
+## 3. GitHub Copilot Licensing (For Follow-Up Azure GenAI Hackathon — February 2027)
 
-- [ ] Generate or verify your **GitHub Golden Ticket** workshop redemption URL & QR code with enough seats for all attendees.
-- [ ] Drop the live redemption URL / QR code onto **Slide 14** of [`presentations/Contoso-Pharma-AI-Immersion-Frontier-Session.pptx`](./presentations/Contoso-Pharma-AI-Immersion-Frontier-Session.pptx).
+- [ ] Generate or verify your **GitHub Golden Ticket** hackathon redemption URL & QR code with enough seats for all attendees ahead of the **Azure GenAI Hackathon (February 2027)**.
+- [ ] Pass `--golden-ticket-url` to `presentations/build_deck.py` if you want the private redemption URL kept in local Slide 14 speaker notes, or distribute directly during Hackathon onboarding.
 - [ ] Test one redemption link in advance to verify seats are active.
 
 ---

@@ -21,13 +21,16 @@ Every topic in **Part A** opens with a **provocative question** (several with no
 
 | Time | Duration | Block | Focus | Materials |
 |---|---|---|---|---|
-| `10:00 – 10:30` | `30 min` | **Part 1 · Opening & Frontier Conversation** | Break or Breach · 4 Microsoft IQs · 6 Frontier Technologies *(discussion-first, click-to-reveal)* | [Presentations](./presentations/README.md) |
-| `10:30 – 11:00` | `30 min` | **Morning Break** | Refreshments & GitHub Golden Ticket activation | [Onboarding](./onboarding/01-vscode-and-copilot-setup.md) |
-| `11:00 – 11:40` | `40 min` | **Stream A · Microsoft Fabric IQ** | Workspace, Lakehouse, Eventhouse, Ontology, Graph GQL, Data & Operations Agents | [Stream A: Fabric IQ](./stream-a-fabric-iq/README.md) |
-| `11:40 – 12:30` | `50 min` | **Agentic Loop (Threadlight) \*** | Spec-driven agent delivery, Foundry Hosted Agents, evals & runtime controls | [Presentations](./presentations/README.md) |
+| `10:00 – 11:00` | `60 min` | **Part 1 · Opening & Frontier Conversation** | Break or Breach · 4 Microsoft IQs · 6 Frontier Technologies *(discussion-first, click-to-reveal)* | [Presentations](./presentations/README.md) |
+| `11:00 – 11:30` | `30 min` | **Morning Break** | Refreshments & Networking | — |
+| `11:30 – 12:00` | `30 min` | **Session A · Agent 365 Control Plane & Project Perception** | Multi-vendor agent sprawl control, Defender/Sentinel SOC output & Guardian Agents | [Presentations](./presentations/README.md) |
+| `12:00 – 12:30` | `30 min` | **Session B · Microsoft Fabric IQ Deep Dive** | Workspace, Lakehouse, Eventhouse, Ontology, Graph GQL, Data & Operations Agents | [Stream A: Fabric IQ](./stream-a-fabric-iq/README.md) |
 | `12:30 – 13:30` | `60 min` | **Lunch Break** | Networking & Q&A | — |
-| `13:30 – 14:15` | `45 min` | **Stream B · Microsoft Foundry IQ \*** | Zero-key Foundry Project, AI Search SOP KB, Fabric Federation, Multi-Agent & Guardrails | [Stream B: Foundry IQ](./stream-b-foundry-iq/README.md) |
-| `14:15 – 15:00` | `45 min` | **Hands-On Labs \*** | Choose from all 3 available streams: **Stream A** (Fabric IQ), **Stream B** (Foundry IQ), or **Stream C** (GitHub Copilot vs Claude — MCPs, Skills, 5-Slide Deck & Fabric Excel App) | [Stream A](./stream-a-fabric-iq/README.md) · [Stream B](./stream-b-foundry-iq/README.md) · [Stream C](./stream-c-copilot-vs-claude/README.md) |
+| `13:30 – 14:00` | `30 min` | **Session C · AI Flex Plan, Agent 365 FinOps & Copilot** | Hard spend limits, ROI analytics, AI Flex Plan budget allocation, Agent Builder & Cowork | [Presentations](./presentations/README.md) |
+| `14:00 – 14:30` | `30 min` | **Session D · Agentic Loop (Threadlight) & Citadel** | API usage, token budgets, throttling/quotas, Foundry Hosted Agents & runtime controls | [Presentations](./presentations/README.md) |
+| `14:30 – 15:00` | `30 min` | **Session E · Microsoft Foundry IQ Live Demo** | Zero-key Foundry Project, AI Search SOP KB, Fabric Federation, Multi-Agent & Guardrails | [Stream B: Foundry IQ](./stream-b-foundry-iq/README.md) |
+
+> **Hands-On Build Moves to Our Follow-Up Event:** With a full card of live team tech demos during the Immersion Day, the three hands-on build tracks below (**Stream A: Fabric IQ**, **Stream B: Foundry IQ**, and **Stream C: GitHub Copilot vs Claude**) serve as the companion kit for our dedicated **Azure GenAI Hackathon (February 2027)**.
 
 ---
 
