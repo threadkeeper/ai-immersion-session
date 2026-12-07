@@ -44,6 +44,7 @@ flowchart TB
 
 ## 📂 Assets in This Folder
 
+- **[`agents/contoso-pharma-workflow.yaml`](./agents/contoso-pharma-workflow.yaml)** & **[`agents/supervisor-agent.yaml`](./agents/supervisor-agent.yaml)** — Declarative Microsoft Foundry / Agent Framework workflow & Supervisor Agent YAML definitions (zero-key Entra ID auth, Foundry IQ KB tool, Fabric Data Agent passthrough, guardrails, and OpenTelemetry tracing)
 - **[`data/sops/`](./data/sops/)** — 5 original Contoso Pharma SOP documents (`SOP-CC-001`, `SOP-QA-014`, `SOP-SC-022`, `SOP-REG-009`, `SOP-IT-031`)
 - **[`src/01_upload_and_index_sops.py`](./src/01_upload_and_index_sops.py)** — Uploads SOPs to Azure Blob Storage, generates embeddings via Microsoft Foundry (`text-embedding-3-large`), and builds the hybrid + semantic Azure AI Search index (Entra ID auth — zero API keys!)
 - **[`src/02_create_foundry_iq_kb.py`](./src/02_create_foundry_iq_kb.py)** — Registers a Foundry IQ Knowledge Source + Knowledge Base using Azure AI Search Agentic Retrieval API (with clean graceful fallback if preview API version varies by region)

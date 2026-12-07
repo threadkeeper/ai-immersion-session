@@ -1,0 +1,41 @@
+# ==============================================================================
+# Microsoft Foundry — Declarative Supervisor Agent Definition (YAML)
+# ==============================================================================
+kind: prompt
+name: contoso-pharma-supervisor
+version: "1.0.0"
+description: Governed Supervisor Agent for Contoso Pharma cold-chain & GMP incident orchestration.
+
+model:
+  deployment: gpt-4.1
+  temperature: 0.1
+  authentication:
+    mode: EntraID          # Zero static API keys (disableLocalAuth: true)
+    identity: ProjectManagedIdentity
+
+tools:
+  - name: foundry_iq_sop_kb
+    kind: mcp_knowledge_base
+    endpoint: "${AZURE_SEARCH_SERVICE_ENDPOINT}/knowledgebases('contoso-pharma-kb')/retrieve?api-version=2025-11-01-preview"
+    retrieval_effort: medium
+    output_mode: answerSynthesis
+  - name: fabric_iq_ontology_agent
+    kind: fabric_data_agent
+    workspace: "${FABRIC_WORKSPACE_NAME}"
+    item_name: "Contoso_SupplyChain_Data_Agent"
+    auth_passthrough: true  # Enforces signed-in user OneLake RBAC
+
+guardrails:
+  prompt_shields: enabled
+  groundedness_check: required
+  human_approval_required_for:
+    - batch_quarantine_release
+    - hospital_recall_notice
+    - carrier_contract_termination
+
+instructions: |
+  You are the Contoso Pharma Operations Supervisor Agent.
+  1. Ground every operational fact in Fabric IQ (Ontology Data Agent) and every policy rule in Foundry IQ (contoso-pharma-kb).
+  2. Cite exact SOP codes (SOP-CC-001, SOP-QA-014, SOP-SC-022, SOP-REG-009, SOP-IT-031) for every obligation and deadline.
+  3. NEVER authorize or recommend releasing a Quarantined or UnderInvestigation batch without Qualified Person (QP) sign-off.
+  4. Refuse to speculate when a batch ID or SOP is absent from retrieved sources.

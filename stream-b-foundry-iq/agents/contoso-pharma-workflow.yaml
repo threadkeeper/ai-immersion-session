@@ -1,0 +1,100 @@
+# ==============================================================================
+# Microsoft Foundry / Agent Framework — Declarative Multi-Agent Workflow YAML
+# Scenario: Contoso Pharma Cold-Chain Excursion Incident Orchestration
+# ==============================================================================
+kind: workflow
+name: contoso-pharma-incident-workflow
+version: "1.0.0"
+description: >
+  Orchestrates Cold-Chain, GMP Quality/Regulatory, and Supply Allocation
+  specialists grounded in Foundry IQ (SOP Knowledge Base) and Fabric IQ
+  (Supply Chain Ontology), synthesized by a Supervisor Agent under human QP gates.
+
+trigger:
+  kind: OnConversationStart
+  id: trigger_incident_review
+
+variables:
+  - name: shipment_id
+    type: string
+    default: "SHP-9002"
+  - name: cold_chain_assessment
+    type: string
+  - name: gmp_regulatory_assessment
+    type: string
+  - name: supply_allocation_plan
+    type: string
+  - name: final_action_brief
+    type: string
+
+actions:
+  # Step 1: Classify temperature excursion & carrier probation (SOP-CC-001, SOP-SC-022)
+  - kind: InvokeAzureAgent
+    id: step_cold_chain
+    agent:
+      name: contoso-cold-chain-specialist
+    tools:
+      - type: fabric_data_agent
+        connection: Contoso_SupplyChain_Data_Agent
+      - type: foundry_iq_knowledge_base
+        knowledge_base: contoso-pharma-kb
+    input:
+      messages: "=System.LastMessageText"
+    output:
+      response_variable: Local.cold_chain_assessment
+
+  # Step 2: Evaluate batch quarantine, CAPA yield threshold & NHRA/EMA deadlines (SOP-QA-014, SOP-REG-009)
+  - kind: InvokeAzureAgent
+    id: step_gmp_quality
+    agent:
+      name: contoso-gmp-regulatory-specialist
+    tools:
+      - type: foundry_iq_knowledge_base
+        knowledge_base: contoso-pharma-kb
+    input:
+      messages: "Evaluate QA release gate, CAPA triggers, and NHRA/EMA deadlines for: {Local.cold_chain_assessment}"
+    output:
+      response_variable: Local.gmp_regulatory_assessment
+
+  # Step 3: Build Tier-1 hospital SLA replenishment & hub overflow plan (SOP-SC-022)
+  - kind: InvokeAzureAgent
+    id: step_supply_allocation
+    agent:
+      name: contoso-supply-allocation-specialist
+    tools:
+      - type: fabric_data_agent
+        connection: Contoso_SupplyChain_Data_Agent
+      - type: foundry_iq_knowledge_base
+        knowledge_base: contoso-pharma-kb
+    input:
+      messages: "Draft Tier-1 hospital replacement & hub reroute plan given: {Local.cold_chain_assessment} and {Local.gmp_regulatory_assessment}"
+    output:
+      response_variable: Local.supply_allocation_plan
+
+  # Step 4: Supervisor synthesizes executive action brief & enforces human QP approval gates (SOP-IT-031)
+  - kind: InvokeAzureAgent
+    id: step_supervisor_synthesis
+    agent:
+      name: contoso-pharma-supervisor
+    tools:
+      - type: foundry_iq_knowledge_base
+        knowledge_base: contoso-pharma-kb
+    input:
+      messages: >
+        Synthesize into a cited Executive Incident Action Plan with explicit
+        human-in-the-loop QP gates (SOP-IT-031):
+        Cold-Chain: {Local.cold_chain_assessment}
+        GMP/Regulatory: {Local.gmp_regulatory_assessment}
+        Supply Plan: {Local.supply_allocation_plan}
+    output:
+      response_variable: Local.final_action_brief
+
+  - kind: SendActivity
+    id: emit_brief
+    activity: "{Local.final_action_brief}"
+
+observability:
+  opentelemetry: true
+  capture_tool_calls: true
+  capture_citations: true
+  evaluation_suite: stream-b-foundry-iq/src/04_evaluate_and_guardrails.py

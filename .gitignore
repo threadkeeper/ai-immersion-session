@@ -22,9 +22,11 @@ env/
 .pytest_cache/
 .ipynb_checkpoints/
 
-# Presentation decks & downloaded local media assets (kept local so private links & third-party visuals are never pushed publicly)
+# Presentation decks, private facilitator PDFs & downloaded local media assets (never pushed publicly)
 *.pptx
 presentations/*.pptx
+presentations/INTERNAL-*.pdf
+presentations/*Facilitator*.pdf
 presentations/assets/
 
 # Logs & temp

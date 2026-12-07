@@ -9,7 +9,21 @@ This folder contains the reproducible Python generator for the **15-slide corpor
 - **Click-to-Reveal PowerPoint Animations:** Every discussion slide opens with **only the Heading + Discussion Question** visible. Click **Next** once to reveal the bullet points and visual together!
 - **All 3 Hands-On Streams Included:** Covers Stream A (Fabric IQ), Stream B (Foundry IQ), Stream C (GitHub Copilot vs Claude), and the dedicated Agentic Loop (Threadlight) deep dive.
 
-## Files
+## Walkthrough Guides (PDFs — Fabric IQ & Foundry IQ L300 Flow)
+
+- **[`Microsoft-IQ-Live-Demo-Walkthrough-Guide.pdf`](./Microsoft-IQ-Live-Demo-Walkthrough-Guide.pdf)** *(Public · 12 landscape 16:9 pages)* — Screen-by-screen click guide for both **Fabric IQ** and **Foundry IQ** with pull-up notebook infographic pages, Fabric Data Agent instructions & queries anatomy, declarative Foundry Agent YAML & code objects breakdowns, multi-agent OpenTelemetry live trace waterfall, red-team guardrails summary, self-paced repo map, and clickable numbered references (`[1]`–`[10]`).
+- **`INTERNAL-Facilitator-Demo-Runbook.pdf`** *(Gitignored · 13 pages)* — Facilitator-only edition adding a live Session Launchpad page with tenant sign-in accounts, direct Azure/Fabric/Foundry portal links, Eventhouse Query URI, and copy-paste terminal commands. Generated locally via [`build_walkthrough_pdfs.py`](./build_walkthrough_pdfs.py):
+  ```powershell
+  # Regenerate public PDF:
+  uv run python presentations/build_walkthrough_pdfs.py --mode public
+
+  # Regenerate local gitignored internal facilitator PDF (reads live endpoints from local .env):
+  uv run --with python-dotenv python presentations/build_walkthrough_pdfs.py --mode internal --tenant-domain <TENANT> --admin-upn <UPN> --demo-ws-id <WS_ID> --fabric-capacity <CAP_NAME> --eventhouse-uri <KUSTO_URI>
+  ```
+
+---
+
+## Files (Interactive Slide Deck)
 
 - **[`build_deck.py`](./build_deck.py)** — Reproducible `python-pptx` generator with OOXML click-to-reveal animations, fitted visuals, and embedded **Facilitator Speaker Notes** on every slide.
 - **`Contoso-Pharma-AI-Immersion-Frontier-Session.pptx`** & **`assets/`** *(both gitignored)* — Generated locally so facilitators can safely embed speaker names, local product visuals, and a private GitHub Golden Ticket QR code on Slide 15 without exposing private info in the public repository.

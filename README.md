@@ -80,7 +80,7 @@ Both streams use an original **Contoso Pharma Manufacturing & Cold-Chain Supply 
 
 ## 🏗️ Facilitator Resources
 
-- **[Presentations & Speaker Guide](./presentations/README.md)** — Interactive PowerPoint deck (`Contoso-Pharma-AI-Immersion-Frontier-Session.pptx`) + reproducible generator script (`build_deck.py`)
+- **[Presentations & Live Demo Walkthrough PDFs](./presentations/README.md)** — Reproducible interactive PowerPoint deck generator (`build_deck.py`) + public screen-by-screen walkthrough & infographic PDF ([`Microsoft-IQ-Live-Demo-Walkthrough-Guide.pdf`](./presentations/Microsoft-IQ-Live-Demo-Walkthrough-Guide.pdf))
 - **[Infrastructure & Provisioning Scripts](./infra/README.md)** — Bicep templates + PowerShell scripts to provision 10 attendee accounts, shared Azure AI Foundry / AI Search / Storage resources, Fabric workspaces, and post-event cleanup
 - **[Facilitator Checklist (`ToDo.md`)](./ToDo.md)** — Pre-flight checklist to prepare your workshop environment and room logistics
 
