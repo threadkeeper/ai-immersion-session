@@ -50,9 +50,9 @@ def build_excel(output_path: Path) -> None:
         ("CAP-1010", "2026-11-15", "Southern Coast Hub",    "Southern Region",  "FLT-SCT-03", "Ambient Fleet",      6100, 28000, 26900, 99.0, 0, "Regional pharmacy network loop",           "coastal.ops@contosopharma.onmicrosoft.com"),
         ("CAP-1011", "2026-11-17", "Southern Coast Hub",    "Southern Region",  "FLT-SCT-06", "Cold-Chain Fleet",   4400, 36000, 35400, 97.4, 0, "On-schedule clinical deliveries",          "coastal.ops@contosopharma.onmicrosoft.com"),
         ("CAP-1012", "2026-11-19", "Southern Coast Hub",    "Southern Region",  "DEP-SCT-02", "Cold Storage Ops",   5900, 33000, 34800, 95.8, 1, "Backup generator maintenance test",        "coastal.ops@contosopharma.onmicrosoft.com"),
-        ("CAP-1013", "2026-11-20", "EuroPort Gateway",      "Western Europe",   "FLT-EUP-11", "Cold-Chain Fleet",   8200, 72000, 70500, 98.6, 0, "Cross-border EU hospital dispatch",        "eu.logistics@contosopharma.onmicrosoft.com"),
-        ("CAP-1014", "2026-11-22", "EuroPort Gateway",      "Western Europe",   "FLT-EUP-14", "Cold-Chain Fleet",   7100, 68000, 79500, 90.4, 3, "Customs congestion + thermal excursion",   "eu.logistics@contosopharma.onmicrosoft.com"),
-        ("CAP-1015", "2026-11-24", "EuroPort Gateway",      "Western Europe",   "DEP-EUP-04", "Warehouse Intake",   9400, 64000, 62800, 98.1, 0, "High-volume biologics clearance",          "eu.logistics@contosopharma.onmicrosoft.com"),
+        ("CAP-1013", "2026-11-20", "WestPort Gateway",      "West Region",   "FLT-WPT-11", "Cold-Chain Fleet",   8200, 72000, 70500, 98.6, 0, "Cross-region hospital dispatch",        "west.logistics@contosopharma.onmicrosoft.com"),
+        ("CAP-1014", "2026-11-22", "WestPort Gateway",      "West Region",   "FLT-WPT-14", "Cold-Chain Fleet",   7100, 68000, 79500, 90.4, 3, "Customs congestion + thermal excursion",   "west.logistics@contosopharma.onmicrosoft.com"),
+        ("CAP-1015", "2026-11-24", "WestPort Gateway",      "West Region",   "DEP-WPT-04", "Warehouse Intake",   9400, 64000, 62800, 98.1, 0, "High-volume biologics clearance",          "west.logistics@contosopharma.onmicrosoft.com"),
         ("CAP-1016", "2026-11-25", "Harbor City Depot",     "Coastal Region",   "FLT-HBC-08", "Express Van",        3900, 34000, 33200, 97.8, 0, "Tier-1 hospital SLA replenishment",        "ops.lead@contosopharma.onmicrosoft.com"),
         ("CAP-1017", "2026-11-27", "Metro Central Hub",     "Central Region",   "FLT-MTC-12", "Cold-Chain Fleet",   6800, 56000, 57900, 95.1, 1, "Peak traffic rerouting surcharge",         "central.ops@contosopharma.onmicrosoft.com"),
         ("CAP-1018", "2026-11-29", "Southern Coast Hub",    "Southern Region",  "FLT-SCT-09", "Cold-Chain Fleet",   4600, 37000, 36100, 98.5, 0, "Month-end cold-chain cycle complete",      "coastal.ops@contosopharma.onmicrosoft.com"),
@@ -73,7 +73,7 @@ def build_excel(output_path: Path) -> None:
         ("Metro Central Hub",     "Central Region",  230000, 96.5, 1),
         ("Bayview Sterile Depot", "Southern Region", 110000, 96.0, 1),
         ("Southern Coast Hub",    "Southern Region", 145000, 96.5, 1),
-        ("EuroPort Gateway",      "Western Europe",  220000, 97.0, 1),
+        ("WestPort Gateway",      "West Region",  220000, 97.0, 1),
     ]
     for t in targets:
         ws2.append(list(t))

@@ -43,7 +43,7 @@ actions:
     output:
       response_variable: Local.cold_chain_assessment
 
-  # Step 2: Evaluate batch quarantine, CAPA yield threshold & NHRA/EMA deadlines (SOP-QA-014, SOP-REG-009)
+  # Step 2: Evaluate batch quarantine, CAPA yield threshold & NRA/ERA deadlines (SOP-QA-014, SOP-REG-009)
   - kind: InvokeAzureAgent
     id: step_gmp_quality
     agent:
@@ -52,7 +52,7 @@ actions:
       - type: foundry_iq_knowledge_base
         knowledge_base: contoso-pharma-kb
     input:
-      messages: "Evaluate QA release gate, CAPA triggers, and NHRA/EMA deadlines for: {Local.cold_chain_assessment}"
+      messages: "Evaluate QA release gate, CAPA triggers, and NRA/ERA deadlines for: {Local.cold_chain_assessment}"
     output:
       response_variable: Local.gmp_regulatory_assessment
 

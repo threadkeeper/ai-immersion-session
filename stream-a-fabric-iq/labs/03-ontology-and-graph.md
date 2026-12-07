@@ -60,7 +60,7 @@ RETURN
 ORDER BY s.maxRecordedTempC DESC
 ```
 
-3. **Discussion Prompt for Your Table:** *Compare this deterministic, auditable 4-hop GQL query with asking a raw LLM over CSVs. Which one would you put in front of a NHRA or EMA GMP auditor?*
+3. **Discussion Prompt for Your Table:** *Compare this deterministic, auditable 4-hop GQL query with asking a raw LLM over CSVs. Which one would you put in front of a NRA or ERA GMP auditor?*
 
 ---
 

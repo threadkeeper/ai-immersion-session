@@ -44,7 +44,7 @@ ColdChainTelemetry
 | order by EventTimestamp desc
 ```
 
-3. Verify you see the excursion alerts for `SHP-9002` (Harbor Plant → Northstar Corridor), `SHP-9005` (Bayview → Metro Central), and `SHP-9009` (EuroPort cold lane).
+3. Verify you see the excursion alerts for `SHP-9002` (Harbor Plant → Northstar Corridor), `SHP-9005` (Bayview → Metro Central), and `SHP-9009` (WestPort cold lane).
 
 ---
 

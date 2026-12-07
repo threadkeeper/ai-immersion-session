@@ -1,6 +1,8 @@
 # Stream A — Microsoft Fabric IQ Hands-On Lab
 
-**Scenario:** *Contoso Pharma Sterile Manufacturing & Cold-Chain Supply Chain*  
+> **Looking for the non-pharma Standard Microsoft L300 Retail track?** See [`standard-l300-zava-retail/fabric-iq/`](../standard-l300-zava-retail/fabric-iq/README.md) (15 Zava Retail entities, zero healthcare domain specifics).
+
+**Scenario:** *100% Synthetic Contoso Healthcare Manufacturing & Cold-Chain Supply Chain* (`ContosoVax-A`, `ContosoOptix`, `ContosoDerma`, `ContosoBioPen`)  
 **Estimated Time:** 30 min (Live Deep Dive Walkthrough) · 75–90 min (Full Hands-On Build)
 
 In this stream, you build an end-to-end **Microsoft Fabric IQ** foundation that turns fragmented manufacturing, logistics, and real-time cold-chain sensor data into a **governed business ontology**, a **multi-hop graph database**, a **Fabric Data Agent**, and a **real-time Operations Agent**.

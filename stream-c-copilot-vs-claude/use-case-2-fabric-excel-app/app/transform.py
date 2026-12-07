@@ -20,7 +20,7 @@ DEFAULT_TARGETS = {
     "Metro Central Hub": {"Region": "Central Region", "MonthlyBudgetCapUSD": 230000, "MinOnTimePct": 96.5, "MaxIncidentThreshold": 1},
     "Bayview Sterile Depot": {"Region": "Southern Region", "MonthlyBudgetCapUSD": 110000, "MinOnTimePct": 96.0, "MaxIncidentThreshold": 1},
     "Southern Coast Hub": {"Region": "Southern Region", "MonthlyBudgetCapUSD": 145000, "MinOnTimePct": 96.5, "MaxIncidentThreshold": 1},
-    "EuroPort Gateway": {"Region": "Western Europe", "MonthlyBudgetCapUSD": 220000, "MinOnTimePct": 97.0, "MaxIncidentThreshold": 1},
+    "WestPort Gateway": {"Region": "West Region", "MonthlyBudgetCapUSD": 220000, "MinOnTimePct": 97.0, "MaxIncidentThreshold": 1},
 }
 
 

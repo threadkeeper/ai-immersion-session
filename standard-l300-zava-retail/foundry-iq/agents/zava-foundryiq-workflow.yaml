@@ -1,0 +1,61 @@
+kind: workflow
+trigger:
+  kind: OnConversationStart
+  id: trigger_wf
+  actions:
+    - kind: SetVariable
+      id: action-capture-input
+      variable: Local.UserPrompt
+      value: =System.LastMessage
+    - kind: InvokeAzureAgent
+      id: action-invoke-supervisor
+      agent:
+        name: Supervisor-Agent
+      input:
+        messages: =System.LastMessage
+      output:
+        autoSend: true
+        messages: Local.RouteDecision
+    - kind: ConditionGroup
+      id: action-route-branch
+      conditions:
+        - condition: =Last(Local.RouteDecision).Text = "Sales-Associate-Agent"
+          id: branch-sales-associate
+          actions:
+            - kind: InvokeAzureAgent
+              id: invoke-sales-associate
+              agent:
+                name: Sales-Associate-Agent
+              input:
+                messages: =System.LastMessage
+              output:
+                autoSend: true
+        - condition: =Last(Local.RouteDecision).Text = "Rewards-Campaign-Agent"
+          id: branch-rewards-campaign
+          actions:
+            - kind: InvokeAzureAgent
+              id: invoke-rewards-campaign
+              agent:
+                name: Rewards-Campaign-Agent
+              input:
+                messages: =System.LastMessage
+              output:
+                autoSend: true
+        - condition: =Last(Local.RouteDecision).Text = "Inventory-Agent"
+          id: branch-inventory
+          actions:
+            - kind: InvokeAzureAgent
+              id: invoke-inventory
+              agent:
+                name: Inventory-Agent
+              input:
+                messages: =System.LastMessage
+              output:
+                autoSend: true
+      elseActions:
+        - kind: SendActivity
+          id: fallback-empty
+          activity: "Unable to route query. Please specify product advice, loyalty/promotions, or inventory availability."
+id: ""
+name: FoundryIQ-Workflow
+description: "Zava Retail L300 multi-agent orchestration workflow routing Supervisor-Agent to Sales-Associate, Rewards-Campaign, and Inventory specialists."

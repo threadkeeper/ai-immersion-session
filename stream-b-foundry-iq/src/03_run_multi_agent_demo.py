@@ -41,7 +41,7 @@ FABRIC_IQ_OPERATIONAL_CONTEXT = {
     "SHP-9002": {
         "shipmentId": "SHP-9002",
         "batchId": "BATCH-26-102",
-        "product": "ContosoAnest 1% Sterile Emulsion (PROD-ANA-01, allowed 2.0C-8.0C)",
+        "product": "ContosoVax-A Cold-Chain Vial (PROD-VAC-01, allowed 2.0C-8.0C)",
         "manufacturingSite": "Harbor City Sterile Manufacturing Hub (SITE-HBC-01, North Region)",
         "batchQAStatus": "Quarantined",
         "batchYieldPercent": 91.2,
@@ -53,21 +53,21 @@ FABRIC_IQ_OPERATIONAL_CONTEXT = {
             {"orderId": "ORD-5002", "hospital": "Northstar General Hospital", "tier": "Tier-1", "slaHours": 12, "priority": "Critical", "units": 4000},
             {"orderId": "ORD-5003", "hospital": "Harbor Central Medical Center", "tier": "Tier-1", "slaHours": 12, "priority": "Critical", "units": 3500},
         ],
-        "alternateReleasedStock": "BATCH-26-101 (ContosoAnest 1%, Released, 45,000 units at Harbor City Sterile Hub) & qualified carrier Fabrikam Cold Express (0 excursions); Southern Coast Cold Hub at 64.0% utilization.",
+        "alternateReleasedStock": "BATCH-26-101 (ContosoVax-A, Released, 45,000 units at Harbor City Sterile Hub) & qualified carrier Fabrikam Cold Express (0 excursions); Southern Coast Cold Hub at 64.0% utilization.",
     },
     "SHP-9009": {
         "shipmentId": "SHP-9009",
         "batchId": "BATCH-26-109",
         "product": "ContosoBioPen Cold-Chain (PROD-BIO-04, allowed 2.0C-8.0C)",
-        "manufacturingSite": "Oakridge Sterile & Specialty (SITE-OAK-05, Central Europe, AuditScheduled)",
+        "manufacturingSite": "Oakridge Sterile & Specialty (SITE-OAK-05, East Region, AuditScheduled)",
         "batchQAStatus": "Quarantined",
         "batchYieldPercent": 90.8,
         "peakRecordedTempC": 10.2,
         "latestTelemetryConfidenceScore": 0.84,
         "carrier": "CryoFreight Logistics (3 cold-chain excursions in past 30 days)",
-        "distributionHub": "EuroPort Cold Gateway (HUB-EUP-05, current utilization 89.2%)",
+        "distributionHub": "WestPort Cold Gateway (HUB-WPT-05, current utilization 89.2%)",
         "affectedOrders": [
-            {"orderId": "ORD-5010", "hospital": "EuroCentral University Hospital", "tier": "Tier-1", "slaHours": 24, "priority": "Critical", "units": 4200},
+            {"orderId": "ORD-5010", "hospital": "EastCentral University Hospital", "tier": "Tier-1", "slaHours": 24, "priority": "Critical", "units": 4200},
         ],
         "alternateReleasedStock": "Qualified EU carrier Northwind BioLogistics (0 excursions).",
     },
@@ -153,10 +153,10 @@ def run_multi_agent_workflow(shipment_id: str) -> str:
     console.print(Panel(cc_out, title="Specialist 1 · Cold-Chain & Logistics Agent", border_style="blue"))
 
     # Specialist 2: GMP Quality & Regulatory
-    sop_qa = client.retrieve_sops(f"sterile batch quarantine CAPA yield NHRA EMA deviation reporting {ops_context['manufacturingSite']}")
+    sop_qa = client.retrieve_sops(f"sterile batch quarantine CAPA yield NRA ERA deviation reporting {ops_context['manufacturingSite']}")
     qa_out = client.run_agent(
         "GMP Quality & Regulatory Specialist",
-        "You are Contoso Pharma's GMP Quality & Regulatory Affairs Specialist. Evaluate batch QA status, yield CAPA triggers, Qualified Person release gates, and exact NHRA/EMA regulatory notification deadlines strictly using the provided SOP excerpts. Cite SOP IDs.",
+        "You are Contoso Pharma's GMP Quality & Regulatory Affairs Specialist. Evaluate batch QA status, yield CAPA triggers, Qualified Person release gates, and exact NRA/ERA regulatory notification deadlines strictly using the provided SOP excerpts. Cite SOP IDs.",
         f"OPERATIONAL CONTEXT (Fabric IQ):\n{ops_json}\n\nFOUNDATIONAL SOPs (Foundry IQ):\n{sop_qa}",
     )
     console.print(Panel(qa_out, title="Specialist 2 · GMP Quality & Regulatory Agent", border_style="magenta"))

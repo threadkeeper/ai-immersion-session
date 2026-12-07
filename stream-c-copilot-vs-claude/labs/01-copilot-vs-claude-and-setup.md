@@ -66,7 +66,7 @@ If you want a standalone, editor-free agentic workspace (just like Claude Deskto
 If you want side-by-side file editing, live browser preview, and **inline Draw.io diagrams rendered right inside chat**:
 
 1. Open the `ai-immersion-session` folder in **VS Code** (or launch a **GitHub Codespace** — `.devcontainer/devcontainer.json` already has Python, Azure CLI, and Copilot ready!).
-2. Open **[`.vscode/mcp.json`](../.vscode/mcp.json)** in VS Code — notice the **Start** CodeLens button above each MCP server!
+2. Open **[`.vscode/mcp.json`](../../.vscode/mcp.json)** in VS Code — notice the **Start** CodeLens button above each MCP server!
 3. Click **Start** on these **zero-auth instant MCPs** first:
    - **`microsoft-learn`** (`https://learn.microsoft.com/api/mcp`) — Live Microsoft Azure/Fabric docs
    - **`drawio`** (`https://mcp.draw.io/mcp`) — Renders interactive Draw.io diagrams **inline in Copilot Chat**!

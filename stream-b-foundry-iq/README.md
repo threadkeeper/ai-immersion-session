@@ -1,11 +1,13 @@
 # Stream B — Microsoft Foundry IQ Hands-On Lab
 
-**Scenario:** *Contoso Pharma Governed Multi-Agent Operations (Cold-Chain + GMP Quality + Supply Allocation)*  
+> **Looking for the non-pharma Standard Microsoft L300 Retail track?** See [`standard-l300-zava-retail/foundry-iq/`](../standard-l300-zava-retail/foundry-iq/README.md) (Zava Retail Holiday Sales, Black Friday Return Policy, `Supervisor-Agent` → `Sales-Associate` / `Rewards-Campaign` / `Inventory` workflow).
+
+**Scenario:** *100% Synthetic Contoso Multi-Agent Operations (Cold-Chain + QA + Supply Allocation)*  
 **Estimated Time:** 30 min (Live Deep Dive Walkthrough) · 75–90 min (Full Hands-On Build)
 
 In Stream A, **Microsoft Fabric IQ** answered *what is happening right now* in our structured operational data (`SHP-9002` hit `11.4°C`, `BATCH-26-102` is `Quarantined`, Northstar General has a Critical order `ORD-5002`).
 
-In Stream B, **Microsoft Foundry IQ** connects that operational reality to **governed unstructured enterprise knowledge** (Contoso Pharma SOPs, GMP release rules, NHRA/EMA reporting timelines, and IT security policies) using **Azure AI Search Agentic Knowledge Bases**, **Microsoft Foundry**, and **Multi-Agent Orchestration**—with zero API keys (Entra ID / Managed Identity only), full citations, and automated guardrails.
+In Stream B, **Microsoft Foundry IQ** connects that operational reality to **governed unstructured enterprise knowledge** (Contoso Pharma SOPs, GMP release rules, NRA/ERA reporting timelines, and IT security policies) using **Azure AI Search Agentic Knowledge Bases**, **Microsoft Foundry**, and **Multi-Agent Orchestration**—with zero API keys (Entra ID / Managed Identity only), full citations, and automated guardrails.
 
 ---
 

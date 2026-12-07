@@ -8,10 +8,10 @@
 ## Step 1: Review the Unstructured Contoso Pharma SOP Documents
 
 Inspect the 5 synthetic policy documents in `stream-b-foundry-iq/data/sops/`:
-1. `SOP-CC-001` — Cold-Chain Excursion thresholds (`2–8°C`, Level 2 `>10°C` = 4-hour quarantine lock + 72-hour stability testing for ContosoAnest; `>=12°C` biologic escalation for ContosoBioPen; `ConfidenceScore < 0.70` = presumed Level 2 excursion)
+1. `SOP-CC-001` — Cold-Chain Excursion thresholds (`2–8°C`, Level 2 `>10°C` = 4-hour quarantine lock + 72-hour stability testing for ContosoVax-A; `>=12°C` biologic escalation for ContosoBioPen; `ConfidenceScore < 0.70` = presumed Level 2 excursion)
 2. `SOP-QA-014` — Sterile Batch Release gate (never ship `Quarantined`/`UnderInvestigation`, mandatory CAPA if yield `< 95%`)
 3. `SOP-SC-022` — Tier-1 Hospital 12–24h SLA reallocation, `> 85%` hub overflow rerouting, carrier probation at `>= 2` excursions in 30 days
-4. `SOP-REG-009` — NHRA 24h / 72h reporting and EMA 48h rapid alert rules + 7-year audit log retention
+4. `SOP-REG-009` — NRA 24h / 72h reporting and ERA 48h rapid alert rules + 7-year audit log retention
 5. `SOP-IT-031` — Enterprise AI Agent Governance & "Break or Breach" security standard
 
 ---

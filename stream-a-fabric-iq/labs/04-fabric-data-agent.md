@@ -33,7 +33,7 @@ Open [`data-agent/test-prompts.md`](../data-agent/test-prompts.md) and test Prom
    > *"Which Tier-1 hospitals have Critical or High priority orders affected by cold-chain temperature excursions? For each affected order, show the hospital, product, peak recorded temperature vs allowed max temperature, batch QA status, and manufacturing site."*
 2. **Inspect the Reasoning Trace:** Expand the generated query/steps inside the Data Agent response to see the exact Ontology/Graph query it executed—fully transparent and auditable!
 3. **Run the Bridge Prompt (Prompt 5):**
-   > *"Shipment SHP-9002 reached 11.4°C for a cold-chain anaesthetic batch. According to Contoso Pharma SOP-CC-001, what is the mandatory quarantine window and NHRA notification requirement?"*
+   > *"Shipment SHP-9002 reached 11.4°C for a cold-chain immunology vaccine batch. According to Contoso Pharma SOP-CC-001, what is the mandatory quarantine window and NRA notification requirement?"*
    - Notice the boundary: **Fabric IQ** owns your structured operational truth, while **Foundry IQ** (Stream B) owns unstructured SOPs & regulatory documents and federates with Fabric IQ!
 
 ---

@@ -28,7 +28,7 @@ Use these prompts during **Part B.1 (Live Deep Dive)** and **Exercise 4** to tes
 > *"Which logistics carriers have had cold-chain excursions, how many shipments did each carrier handle, and which distribution hubs were those shipments routed through?"*
 
 **What to point out live:**
-- Highlights carrier reliability differences (e.g., `CryoFreight Logistics` vs `Fabrikam Cold Express`) and connects shipments to hubs (`Harbor City Logistics Hub`, `Metro Central Cold-Chain DC`, `EuroPort EU Gateway`).
+- Highlights carrier reliability differences (e.g., `CryoFreight Logistics` vs `Fabrikam Cold Express`) and connects shipments to hubs (`Harbor City Logistics Hub`, `Metro Central Cold-Chain DC`, `WestPort Cold Gateway`).
 
 ---
 
@@ -43,7 +43,7 @@ Use these prompts during **Part B.1 (Live Deep Dive)** and **Exercise 4** to tes
 
 ## Prompt 5 — Bridge Question to Stream B (Foundry IQ!)
 > **Prompt:**  
-> *"Shipment SHP-9002 reached 11.4°C for a cold-chain anaesthetic batch. According to Contoso Pharma SOP-CC-001, what is the mandatory quarantine window and NHRA notification requirement?"*
+> *"Shipment SHP-9002 reached 11.4°C for a cold-chain immunology vaccine batch. According to Contoso Pharma SOP-CC-001, what is the mandatory quarantine window and NRA notification requirement?"*
 
 **Expected behaviour (and why it's the perfect segue to Stream B!):**
 - Fabric IQ knows the **structured operational facts** about `SHP-9002`, its batch, and affected hospitals—but it does **not** store unstructured regulatory SOP PDFs/Markdown policies!

@@ -55,7 +55,7 @@ def main() -> None:
     ks_payload = {
         "name": ks_name,
         "kind": "searchIndex",
-        "description": "Contoso Pharma synthetic SOPs covering cold-chain excursions (SOP-CC-001), sterile QA release (SOP-QA-014), hospital SLA allocation (SOP-SC-022), NHRA/EMA reporting (SOP-REG-009), and AI security governance (SOP-IT-031).",
+        "description": "Contoso Pharma synthetic SOPs covering cold-chain excursions (SOP-CC-001), sterile QA release (SOP-QA-014), hospital SLA allocation (SOP-SC-022), NRA/ERA reporting (SOP-REG-009), and AI security governance (SOP-IT-031).",
         "searchIndexParameters": {
             "searchIndexName": index_name,
             "semanticConfigurationName": "pharma-semantic-config",

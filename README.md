@@ -1,9 +1,9 @@
 # Contoso Pharma IT — AI Immersion Session & Hands-On Hackathon
 
 > **Interactive Executive Conversation & Technical Deep Dive**  
-> **Format:** 2-Hour Live Immersion (Part A: Frontier Conversation · Part B: Live Deep Dive) + Self-Paced Full-Day Hackathon Companion Labs
+> **Format:** 5-Hour Live Immersion (10:00 – 15:00 · Challenge-First Frontier Dialogue · 5 Live Tech Demos · 3-Page FY27 Commercial Reference) + Two Side-by-Side Synthetic Demo Tracks
 
-Welcome to the **Contoso Pharma IT AI Immersion Session** repository. This repository contains everything you need for both the live interactive discussion and the hands-on build across **Microsoft Fabric IQ** and **Microsoft Foundry IQ**, running on our dedicated hackathon tenant (`contosopharma.onmicrosoft.com`).
+Welcome to the **AI Immersion Session** repository. This repository contains everything needed for the interactive IT leadership discussion and live technical demos across **Microsoft Fabric IQ** and **Microsoft Foundry IQ**, with **two side-by-side synthetic demo tracks** (**Standard Microsoft L300 Zava Retail** and **Sanitized Contoso Synthetic Healthcare**).
 
 ---
 
@@ -24,11 +24,11 @@ Every topic in **Part A** opens with a **provocative question** (several with no
 | `10:00 – 11:00` | `60 min` | **Part 1 · Opening & Frontier Conversation** | Break or Breach · 4 Microsoft IQs · 6 Frontier Technologies *(discussion-first, click-to-reveal)* | [Presentations](./presentations/README.md) |
 | `11:00 – 11:30` | `30 min` | **Morning Break** | Refreshments & Networking | — |
 | `11:30 – 12:00` | `30 min` | **Session A · Agent 365 Control Plane & Project Perception** | Multi-vendor agent sprawl control, Defender/Sentinel SOC output & Guardian Agents | [Presentations](./presentations/README.md) |
-| `12:00 – 12:30` | `30 min` | **Session B · Microsoft Fabric IQ Deep Dive** | Workspace, Lakehouse, Eventhouse, Ontology, Graph GQL, Data & Operations Agents | [Stream A: Fabric IQ](./stream-a-fabric-iq/README.md) |
+| `12:00 – 12:30` | `30 min` | **Session B · Microsoft Fabric IQ Deep Dive** | Workspace, Lakehouse, Eventhouse, Ontology, Graph GQL, Data & Operations Agents | [Zava Retail L300](./standard-l300-zava-retail/fabric-iq/README.md) · [Contoso Stream A](./stream-a-fabric-iq/README.md) |
 | `12:30 – 13:30` | `60 min` | **Lunch Break** | Networking & Q&A | — |
 | `13:30 – 14:00` | `30 min` | **Session C · AI Flex Plan, Agent 365 FinOps & Copilot** | Hard spend limits, ROI analytics, AI Flex Plan budget allocation, Agent Builder & Cowork | [Presentations](./presentations/README.md) |
 | `14:00 – 14:30` | `30 min` | **Session D · Agentic Loop (Threadlight) & Citadel** | API usage, token budgets, throttling/quotas, Foundry Hosted Agents & runtime controls | [Presentations](./presentations/README.md) |
-| `14:30 – 15:00` | `30 min` | **Session E · Microsoft Foundry IQ Live Demo** | Zero-key Foundry Project, AI Search SOP KB, Fabric Federation, Multi-Agent & Guardrails | [Stream B: Foundry IQ](./stream-b-foundry-iq/README.md) |
+| `14:30 – 15:00` | `30 min` | **Session E · Microsoft Foundry IQ Live Demo** | Zero-key Foundry Project, AI Search KB, Fabric Federation, Multi-Agent & Guardrails | [Zava Retail L300](./standard-l300-zava-retail/foundry-iq/README.md) · [Contoso Stream B](./stream-b-foundry-iq/README.md) |
 
 > **Hands-On Build Moves to Our Follow-Up Event:** With a full card of live team tech demos during the Immersion Day, the three hands-on build tracks below (**Stream A: Fabric IQ**, **Stream B: Foundry IQ**, and **Stream C: GitHub Copilot vs Claude**) serve as the companion kit for our dedicated **Azure GenAI Hackathon (February 2027)**.
 
@@ -45,9 +45,12 @@ Complete these two short setup guides before starting either hands-on stream:
 
 ---
 
-## 🧪 Choose Your Hands-On Stream
+## 🧪 Choose Your Demo / Hackathon Track (Two Side-by-Side Options)
 
-Both streams use an original **Contoso Pharma Manufacturing & Cold-Chain Supply Chain** scenario (Harbor City & Bayview sterile manufacturing sites, cold-chain shipments, hospital/pharmacy inventory, NHRA/EMA GMP deviations, and SOP compliance).
+This repository includes **two complete, zero-customer-name, 100% synthetic demo tracks** so facilitators can pick the cleanest fit for their audience:
+
+1. **[Standard Microsoft L300 Track — Zava Retail (`standard-l300-zava-retail/`)](./standard-l300-zava-retail/README.md)** *(Recommended for pure "Art of the Possible" platform demos)* — Aligned directly to Microsoft's official **Fabric IQ** & **Foundry IQ** L300 TechLabs (15 Zava Retail entities, Black Friday Return Policy, `Supervisor-Agent` → `Sales-Associate` / `Rewards-Campaign` / `Inventory` workflow, zero pharma domain specifics).
+2. **Sanitized Contoso Synthetic Healthcare Track (`stream-a-fabric-iq/` & `stream-b-foundry-iq/` below)** — 100% fictional Contoso cold-chain products (`ContosoVax-A`, `ContosoOptix`, `ContosoDerma`, `ContosoBioPen`), fictional regions (`North/West/East Region`), and synthetic regulatory rules (`NRA/ERA`).
 
 ### Stream A — [Microsoft Fabric IQ](./stream-a-fabric-iq/README.md)
 *Unify structured & streaming operational data into a business ontology, graph database, Data Agent, and real-time Operations Agent.*
@@ -89,4 +92,4 @@ Both streams use an original **Contoso Pharma Manufacturing & Cold-Chain Supply 
 
 ---
 
-*Built for the Contoso Pharma IT AI Immersion Session. All datasets, policies, and batch records in this repository are 100% synthetic training data created exclusively for educational workshop demonstrations.*
+*All datasets, policies, retail catalogs, and synthetic records across both tracks (`standard-l300-zava-retail/` and `stream-a`/`stream-b` Contoso) are 100% synthetic training data created exclusively for educational workshop demonstrations.*
