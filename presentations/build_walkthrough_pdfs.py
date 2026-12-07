@@ -1220,12 +1220,16 @@ def html_to_pdf(html_content: str, pdf_path: Path) -> None:
     pdf_path.parent.mkdir(parents=True, exist_ok=True)
     with tempfile.TemporaryDirectory() as tmpdir:
         html_file = Path(tmpdir) / "walkthrough.html"
+        profile_dir = Path(tmpdir) / "profile"
+        profile_dir.mkdir(exist_ok=True)
         html_file.write_text(html_content, encoding="utf-8")
         cmd = [
             browser,
             "--headless=new",
             "--disable-gpu",
             "--no-sandbox",
+            "--no-first-run",
+            f"--user-data-dir={profile_dir}",
             "--run-all-compositor-stages-before-draw",
             "--no-pdf-header-footer",
             f"--print-to-pdf={pdf_path}",
