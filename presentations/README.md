@@ -10,7 +10,12 @@ This folder contains the reproducible Python generator for the **17-slide corpor
 
 ## Walkthrough Guides (PDFs — Fabric IQ & Foundry IQ L300 Flow)
 
-- **[`Microsoft-IQ-Live-Demo-Walkthrough-Guide.pdf`](./Microsoft-IQ-Live-Demo-Walkthrough-Guide.pdf)** *(Public · 12 landscape 16:9 pages)* — Screen-by-screen click guide for both **Fabric IQ** and **Foundry IQ** with pull-up notebook infographic pages, Fabric Data Agent instructions & queries anatomy, declarative Foundry Agent YAML & code objects breakdowns, multi-agent OpenTelemetry live trace waterfall, red-team guardrails summary, self-paced repo map, and clickable numbered references (`[1]`–`[10]`).
+- **Private presenter runbooks and their dedicated builders:** local-only; excluded from the public repository.
+- **[`Microsoft-IQ-Zava-L300-Live-Demo-Walkthrough-Guide.pdf`](./Microsoft-IQ-Zava-L300-Live-Demo-Walkthrough-Guide.pdf)** *(Public · 14 landscape 16:9 pages · **Exact Official Microsoft L300 Zava Retail Edition**)* — Complete, step-by-step walkthrough following both official Microsoft L300 Zava TechLabs verbatim (**Fabric IQ Lab 1 Ex 01–05** + **Foundry IQ Lab 2 Ex 1–6**) with the exact **50,977-row** `retail_ontology_package.iq`, `fabriciq_ontology_accelerator-0.1.0-py3-none-any.whl`, exact notebooks, **68-item** Product Catalog, **Joe Platinum (32.40%)** Loyalty, unencrypted Black Friday Return Policy, `agents.py`, `FoundryIQ-Workflow.yaml`, `run_zava_workflow.py`, and Dec-2026 zero-key/portal safeguards. Generated via [`build_zava_l300_walkthrough_pdf.py`](./build_zava_l300_walkthrough_pdf.py):
+  ```powershell
+  python presentations/build_zava_l300_walkthrough_pdf.py
+  ```
+- **[`Microsoft-IQ-Live-Demo-Walkthrough-Guide.pdf`](./Microsoft-IQ-Live-Demo-Walkthrough-Guide.pdf)** *(Public · 12 landscape 16:9 pages · Contoso Pharma Edition)* — Screen-by-screen click guide for both **Fabric IQ** and **Foundry IQ** tailored to the synthetic Contoso Pharma cold-chain scenario (`stream-a-fabric-iq/` + `stream-b-foundry-iq/`), with clickable numbered references (`[1]`–`[10]`).
 - **`INTERNAL-Facilitator-Demo-Runbook.pdf`** *(Gitignored · 13 pages)* — Facilitator-only edition adding a live Session Launchpad page with tenant sign-in accounts, direct Azure/Fabric/Foundry portal links, Eventhouse Query URI, and copy-paste terminal commands. Generated locally via [`build_walkthrough_pdfs.py`](./build_walkthrough_pdfs.py):
   ```powershell
   # Regenerate public PDF:

@@ -33,8 +33,8 @@ az login --tenant contosopharma.onmicrosoft.com
 # 3. Create 1 Instructor Demo workspace + 10 Attendee Fabric workspaces and seed Demo notebooks
 .\infra\scripts\03-provision-fabric-workspaces.ps1 -CapacityName <fabric-capacity-name>
 
-# 4. After the session in Harbor City: Clean up everything to stop spend!
-.\infra\scripts\04-cleanup-hackathon.ps1 -ResourceGroup rg-pharma-ai-immersion -DeleteUsers
+# 4. After the session: Clean up everything to stop spend!
+.\infra\scripts\04-cleanup-hackathon.ps1 -ResourceGroup rg-pharma-ai-immersion -DeleteFabricWorkspaces -DeleteUsers
 ```
 
 > **Security Note:** Never commit `attendees-credentials.csv`, `attendees-credentials.txt`, or `.env` to Git. All three patterns are blocked in `.gitignore`.

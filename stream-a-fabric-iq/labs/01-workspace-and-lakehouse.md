@@ -45,13 +45,13 @@ After the notebook completes (~45–90 seconds):
 2. Confirm all **8 tables** appear:
    - `manufacturing_site` (5 rows)
    - `product` (8 rows)
-   - `production_batch` (12 rows)
-   - `distribution_hub` (5 rows)
-   - `shipment` (12 rows — including 3 cold-chain temperature excursions!)
-   - `hospital_customer` (6 rows)
-   - `customer_order` (14 rows)
-   - `data_verification` (summary row counts & excursion audit check)
-3. Click **`data_verification`** to preview the row counts and verify there are **3 cold-chain excursions** and **3 non-released batches** (`Quarantined` / `UnderInvestigation`).
+   - `production_batch` (1,500 rows — 1,497 Released, 2 Quarantined, 1 UnderInvestigation)
+   - `distribution_hub` (5 rows — 3 above 80% utilization)
+   - `shipment` (10,000 rows — including 3 active cold-chain temperature excursions: `SHP-9002`, `SHP-9005`, `SHP-9009`)
+   - `hospital_customer` (200 rows)
+   - `customer_order` (100,000 rows — 5 active orders directly affected by excursions)
+   - `data_verification` (dynamically computed row counts & excursion audit check)
+3. Click **`data_verification`** to preview the row counts and verify there are **3 active cold-chain excursions** and **3 non-released batches** (`Quarantined` / `UnderInvestigation`).
 
 ---
 

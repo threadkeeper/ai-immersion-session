@@ -28,23 +28,30 @@ Use this checklist to prepare your demo tenant, live demos (**Track 1: Standard 
 
 ## 2. Warm Up Live Demos (Pick Track 1 or Track 2 — At Least 2 Hours Before Session)
 
-### Track 1 (Recommended Standard L300) — Zava Retail (`ws-zava-retail-fabric-iq` & `zava-retail-kb`)
+### Track 1 (Recommended Standard L300) — Zava Retail (`ws-zava-retail-fabric-iq` & `foundry-lab-knowledgebase`)
+- **Full Step-by-Step Guide:** [`presentations/Microsoft-IQ-Zava-L300-Live-Demo-Walkthrough-Guide.pdf`](./presentations/Microsoft-IQ-Zava-L300-Live-Demo-Walkthrough-Guide.pdf)
 - [ ] **Fabric IQ (`ws-zava-retail-fabric-iq`):**
-  - [ ] Open `00_generate_zava_retail_data` → attach `Retail_Lakehouse` → **Run all** (creates all 15 Zava Retail Delta tables in `dbo`).
-  - [ ] Create Eventhouse `Retail_Eventhouse` → paste Query URI into `01_load_zava_eventhouse_telemetry` → run Cells 1–3 *(keep Cell 4 ready to trigger the live Operations Agent Teams alert!)*.
-  - [ ] Open `02_create_zava_retail_ontology` → attach `Retail_Lakehouse` → **Run all** (~10–15 min for `Retail_Ontology` backing Graph to reach **Ready**).
-  - [ ] Create & publish `Retail_DataAgent` using [`standard-l300-zava-retail/fabric-iq/data-agent/ai-instructions.md`](./standard-l300-zava-retail/fabric-iq/data-agent/ai-instructions.md) and test prompts from [`test-prompts.md`](./standard-l300-zava-retail/fabric-iq/data-agent/test-prompts.md).
-- [ ] **Foundry IQ (`rg-contoso-ai-immersion` / `zava-retail-kb`):**
-  - [ ] Index Zava Retail policies & create `zava-retail-kb`:
+  - [ ] Confirm `Retail_Lakehouse/Files` contains `retail_ontology_package.iq`, `fabriciq_ontology_accelerator-0.1.0-py3-none-any.whl`, and `Zava Black Friday Return Policy.docx` *(already uploaded to `ws-zava-retail-fabric-iq`)*.
+  - [ ] Create Eventhouse `Retail_Eventhouse` → copy **Query URI** → paste into Cell 3 of **`Generate Ontology Data`** → **Run all** (loads 15 `dbo.*` Delta tables / 20,983 rows + 3 KQL tables / 29,994 rows).
+  - [ ] Paste Query URI into Cell 2 of **`Create Ontology from Package`** → **Run all** (creates **`Retail_Ontology`** with 15 entities & 24 relationships).
+  - [ ] Create & publish **`Ontology_DataAgent`** using [`ai-instructions-ontology.md`](./standard-l300-zava-retail/fabric-iq/data-agent/ai-instructions-ontology.md) *(headless check: `python standard-l300-zava-retail/fabric-iq/data-agent/ask_data_agent.py --agent Ontology_DataAgent --all-lab-prompts`)*.
+  - [ ] **Manual portal-only:** **`OperationsAgent`** (Generate playbook), `Inventory_Action`, **`Forecast_Activator`** Teams flow using [`operations-agent-config.md`](./standard-l300-zava-retail/fabric-iq/data-agent/operations-agent-config.md), then the KQL `.ingest inline` anomaly rows.
+- [ ] **Foundry IQ (`foundry-lab-knowledgebase` & `FoundryIQ-Workflow`):**
+  - [ ] Pre-load `customerloyalty` Blob (**Joe Platinum 32.40%**) + **68-item** `product-catalog-index` in one zero-key command *(if Storage is network-locked the Blob step fails; use step below instead)*:
     ```powershell
-    python standard-l300-zava-retail/foundry-iq/src/01_upload_and_index_policies.py
-    python standard-l300-zava-retail/foundry-iq/src/02_create_zava_foundry_iq_kb.py
+    python standard-l300-zava-retail/foundry-iq/agents-build/00_setup_zava_foundry_prereqs.py
     ```
-  - [ ] Verify multi-agent routing & **4/4 PASS** guardrails:
+  - [ ] Create & publish `Retail_DataAgent` (all 15 `dbo` tables) + grant AI Search identity **Contributor** in Fabric Workspace **Manage access** and **Cognitive Services OpenAI User** on the Foundry account.
+  - [ ] Build the KB, connections and agents (portal Ex 3–4 **or** scripted):
     ```powershell
-    python standard-l300-zava-retail/foundry-iq/src/03_run_zava_multi_agent_demo.py
-    python standard-l300-zava-retail/foundry-iq/src/04_evaluate_zava_guardrails.py
+    cd standard-l300-zava-retail/foundry-iq/agents-build
+    python ./01_create_foundry_lab_knowledgebase.py
+    python ./02_create_foundry_connections.py
+    python -m pip install -r ./requirement.txt
+    python ./agents.py --include-supervisor
+    python ./run_zava_workflow.py
     ```
+  - [ ] **Manual portal-only:** `Guardrail11` (Task 6.1) and Evaluations (Task 6.2).
 
 ### Track 2 (Sanitized Contoso Synthetic Healthcare) — `ws-contoso-demo-fabric-iq` & `contoso-pharma-kb`
 - [ ] **Fabric IQ (`ws-contoso-demo-fabric-iq`):**

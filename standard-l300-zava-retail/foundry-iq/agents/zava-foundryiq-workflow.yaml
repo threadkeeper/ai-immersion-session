@@ -10,7 +10,7 @@ trigger:
     - kind: InvokeAzureAgent
       id: action-invoke-supervisor
       agent:
-        name: Supervisor-Agent
+        name: Retail-Routing-Classifier-Agent
       input:
         messages: =System.LastMessage
       output:
@@ -19,35 +19,35 @@ trigger:
     - kind: ConditionGroup
       id: action-route-branch
       conditions:
-        - condition: =Last(Local.RouteDecision).Text = "Sales-Associate-Agent"
+        - condition: =Last(Local.RouteDecision).Text = "Retail-Sales-Associate-Agent"
           id: branch-sales-associate
           actions:
             - kind: InvokeAzureAgent
               id: invoke-sales-associate
               agent:
-                name: Sales-Associate-Agent
+                name: Retail-Sales-Associate-Agent
               input:
                 messages: =System.LastMessage
               output:
                 autoSend: true
-        - condition: =Last(Local.RouteDecision).Text = "Rewards-Campaign-Agent"
+        - condition: =Last(Local.RouteDecision).Text = "Retail-Rewards-Campaign-Agent"
           id: branch-rewards-campaign
           actions:
             - kind: InvokeAzureAgent
               id: invoke-rewards-campaign
               agent:
-                name: Rewards-Campaign-Agent
+                name: Retail-Rewards-Campaign-Agent
               input:
                 messages: =System.LastMessage
               output:
                 autoSend: true
-        - condition: =Last(Local.RouteDecision).Text = "Inventory-Agent"
+        - condition: =Last(Local.RouteDecision).Text = "Retail-Inventory-Agent"
           id: branch-inventory
           actions:
             - kind: InvokeAzureAgent
               id: invoke-inventory
               agent:
-                name: Inventory-Agent
+                name: Retail-Inventory-Agent
               input:
                 messages: =System.LastMessage
               output:
@@ -58,4 +58,4 @@ trigger:
           activity: "Unable to route query. Please specify product advice, loyalty/promotions, or inventory availability."
 id: ""
 name: FoundryIQ-Workflow
-description: "Zava Retail L300 multi-agent orchestration workflow routing Supervisor-Agent to Sales-Associate, Rewards-Campaign, and Inventory specialists."
+description: "Zava Retail L300 multi-agent orchestration workflow routing Retail-Routing-Classifier-Agent to Retail-Sales-Associate, Retail-Rewards-Campaign, and Retail-Inventory specialists."

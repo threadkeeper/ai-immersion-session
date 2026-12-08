@@ -3,6 +3,12 @@
 .env.local
 .env.*
 !.env.sample
+parameters.env
+!parameters.env.example
+*.pem
+*.key
+*.pfx
+*.p12
 *credentials*.csv
 *credentials*.txt
 *credentials*.json
@@ -27,14 +33,23 @@ env/
 presentations/*.pptx
 presentations/*.pdf
 !presentations/Microsoft-IQ-Live-Demo-Walkthrough-Guide.pdf
+!presentations/Microsoft-IQ-Live-Demo-Walkthrough-Guide-v2.pdf
+!presentations/Microsoft-IQ-Zava-L300-Live-Demo-Walkthrough-Guide.pdf
 presentations/INTERNAL-*.pdf
+presentations/INTERNAL-*.md
+presentations/build_*_internal_demo_runbook.py
 presentations/*Facilitator*.pdf
 presentations/assets/
 review.md
 ms-ai-cost-levers-fy27-report.md
 
+# Workbooks uploaded through the demo app may contain private customer data
+stream-c-copilot-vs-claude/use-case-2-fabric-excel-app/data/_uploaded_*
+
 # Logs & temp
 *.log
+*.tmp
+*.bak
 tmp/
 temp/
 

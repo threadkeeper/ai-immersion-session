@@ -26,6 +26,6 @@
 ---
 
 ## 3. Sample Member Lookup Reference (Synthetic)
-- **Joe Miller (`CUST-1001`):** **Platinum Tier** · `14,850` points · **15% member discount** · Eligible for Platinum Black Friday early access and up to 30% combined promotional cap.
-- **Elena Vance (`CUST-1002`):** **Platinum Tier** · `19,420` points · **15% member discount**.
-- **Marcus Chen (`CUST-1003`):** **Gold Tier** · `6,800` points · **10% member discount**.
+- **Joe (`CUST-10021`):** **Platinum Tier** · `18,450` points · **32.40% Black Friday personalized discount** · Eligible for Platinum Black Friday early access and 90-day priority returns.
+- **Sarah Johnson (`CUST-10058`):** **Platinum Tier** · `15,120` points · **28.90% personalized discount**.
+- **Maria Chen (`CUST-10034`):** **Gold Tier** · `7,820` points · **21.75% personalized discount**.

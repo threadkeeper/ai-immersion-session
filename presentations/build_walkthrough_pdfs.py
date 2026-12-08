@@ -178,15 +178,15 @@ SVG_NOTEBOOKS_DATA = """
 
   <path d="M 200 78 L 354 76 L 355 182 L 199 184 Z" fill="#F5F7FA" stroke="#D8E0EB" stroke-width="1.4"/>
   <text x="210" y="100" class="svg-sub">2. 7 Delta Tables</text>
-  <text x="210" y="122" class="svg-small">• 5 Sites · 8 Products</text>
-  <text x="210" y="140" class="svg-small">• 12 Batches · 5 Hubs</text>
-  <text x="210" y="158" class="svg-small">• 12 Shipments · 14 Orders</text>
+  <text x="210" y="122" class="svg-small">• 1,500 Batches · 5 Sites</text>
+  <text x="210" y="140" class="svg-small">• 10,000 Shipments</text>
+  <text x="210" y="158" class="svg-small">• 200 Hospitals · 100k Orders</text>
 
   <path d="M 376 78 L 518 76 L 519 182 L 375 184 Z" fill="#EEF2F7" stroke="#0078D4" stroke-width="1.4"/>
   <text x="386" y="100" class="svg-sub" fill="#002855">3. Built-In Crisis</text>
-  <text x="386" y="122" class="svg-small">• 3 Cold Excursions</text>
+  <text x="386" y="122" class="svg-small">• 3 Active Excursions</text>
   <text x="386" y="140" class="svg-small">• SHP-9002 (11.4°C)</text>
-  <text x="386" y="158" class="svg-small">• 3 QA Quarantines</text>
+  <text x="386" y="158" class="svg-small">• 3 Non-Released Lots</text>
 
   <path d="M 180 130 L 196 130" fill="none" stroke="#0078D4" stroke-width="1.7" marker-end="url(#nbArr)"/>
   <path d="M 356 130 L 372 130" fill="none" stroke="#0078D4" stroke-width="1.7" marker-end="url(#nbArr)"/>
@@ -209,12 +209,12 @@ SVG_NOTEBOOKS_DATA = """
 
   <path d="M 770 78 L 924 76 L 925 182 L 769 184 Z" fill="#F5F7FA" stroke="#D8E0EB" stroke-width="1.4"/>
   <text x="780" y="100" class="svg-sub">2. Baseline Stream</text>
-  <text x="780" y="122" class="svg-small">• 48 IoT sensor rows</text>
+  <text x="780" y="122" class="svg-small">• 1,000,000 IoT rows</text>
   <text x="780" y="140" class="svg-small">• 2°C–8°C cold lane</text>
   <text x="780" y="158" class="svg-small">• +6 excursion alerts</text>
 
   <path d="M 946 78 L 1090 76 L 1091 182 L 945 184 Z" fill="#EEF2F7" stroke="#005A9E" stroke-width="1.4"/>
-  <text x="956" y="100" class="svg-sub" fill="#002855">3. Cell 4 Live Spike</text>
+  <text x="956" y="100" class="svg-sub" fill="#002855">3. Live Trigger Cell</text>
   <text x="956" y="122" class="svg-small">• Run live in demo!</text>
   <text x="956" y="140" class="svg-small">• 12.6°C · Conf 0.38</text>
   <text x="956" y="158" class="svg-small">• Fires Ops Agent</text>
@@ -224,7 +224,7 @@ SVG_NOTEBOOKS_DATA = """
 
   <path d="M 602 204 L 1090 202 L 1091 272 L 601 274 Z" fill="#F5F7FA" stroke="#D8E0EB" stroke-width="1.2" stroke-dasharray="4 3"/>
   <text x="616" y="228" class="svg-sub" fill="#002855">Output: ColdChainTelemetry KQL table in Eventhouse</text>
-  <text x="616" y="252" class="svg-small">Why show this slide? Combines batch + real-time telemetry; Cell 4 acts as the live "red button" for Operations Agent alerts.</text>
+  <text x="616" y="252" class="svg-small">Run baseline cells first; save the final Live Demo Trigger cell as your "red button" for Operations Agent alerts.</text>
 </svg>
 """
 
@@ -318,8 +318,8 @@ SVG_ONTOLOGY_GRAPH = """
   <text x="742" y="232" class="svg-tiny">Polls async LRO operation until Succeeded (replaces 70+ UI clicks!)</text>
 
   <path d="M 730 256 L 1088 254 L 1089 300 L 729 302 Z" fill="#F5F7FA" stroke="#D8E0EB" stroke-width="1.2"/>
-  <text x="742" y="276" class="svg-sub">Step 4 · Backing Fabric Graph DB Auto-Builds</text>
-  <text x="742" y="293" class="svg-tiny">Ready in ~5–12 min on F8 → Feeds GQL &amp; Data Agent</text>
+  <text x="742" y="276" class="svg-sub">Step 4 · Graph Model Item Auto-Created</text>
+  <text x="742" y="293" class="svg-tiny">Appears in the workspace → Feeds GQL &amp; Data Agent</text>
 </svg>
 """
 
@@ -697,7 +697,7 @@ def render_html(is_internal: bool, cfg: dict[str, str]) -> str:
                   <tr><td><strong>Attendee Accounts</strong></td><td><code>{esc(cfg['attendee_pattern'])}</code> (local gitignored <code>attendees-credentials.txt</code>)</td></tr>
                   <tr><td><strong>Fabric Demo Workspace</strong></td><td><a href="{esc(cfg['fabric_ws_url'])}">{esc(ws_name)} → Open in Fabric</a></td></tr>
                   <tr><td><strong>Fabric F8 Capacity</strong></td><td><a href="{esc(cfg['fabric_cap_url'])}">{esc(cfg['fabric_capacity'])} (Confirm Active!)</a></td></tr>
-                  <tr><td><strong>Fabric Admin Settings</strong></td><td><a href="{esc(cfg['fabric_admin_url'])}">Tenant Settings (Ontology / Data &amp; Ops Agent)</a></td></tr>
+                  <tr><td><strong>Fabric Admin Settings</strong></td><td><a href="{esc(cfg['fabric_admin_url'])}">OneLake catalog → Govern → Configurations → Tenant settings</a></td></tr>
                   <tr><td><strong>Foundry Project</strong></td><td><a href="{esc(cfg['foundry_proj_url'])}">{esc(proj_name)} ({esc(cfg['foundry_account'])})</a></td></tr>
                   <tr><td><strong>AI Search (Foundry IQ)</strong></td><td><a href="{esc(cfg['search_portal_url'])}">{esc(cfg['search_name'])} (KB: {esc(kb_name)})</a></td></tr>
                 </tbody>
@@ -723,7 +723,7 @@ uv run --with-requirements requirements.txt python 03_run_multi_agent_demo.py --
 uv run --with-requirements requirements.txt python 04_evaluate_and_guardrails.py</pre>
             </div>
           </div>
-          <div class="lead-bar"><strong>Pre-Session Gate (T-30 min):</strong> Verify <strong>{esc(cfg['fabric_capacity'])}</strong> is <strong>Active</strong>, Ontology Graph shows <strong>Ready</strong>, and <code>04_evaluate_and_guardrails.py</code> returns <strong>4/4 PASS</strong>.</div>
+          <div class="lead-bar"><strong>Pre-Session Gate (T-30 min):</strong> Verify <strong>{esc(cfg['fabric_capacity'])}</strong> is <strong>Active</strong>, run Notebooks <strong>00 → 01 (baseline) → 02</strong> (or run live on Pages 3–5), confirm the ontology's <strong>Graph model</strong> item exists and returns data (<strong>Query</strong> mode), and verify <code>04_evaluate_and_guardrails.py</code> returns <strong>4/4 PASS</strong>.</div>
         """
         pages.append(("internal", p_int))
 
@@ -738,24 +738,24 @@ uv run --with-requirements requirements.txt python 04_evaluate_and_guardrails.py
       <div class="grid-2">
         <div>
           <div class="step-block">
-            <div class="step-title">Screen 1 · Fabric Workspace (<code>{esc(ws_name)}</code>)</div>
+            <div class="step-title">Screen 1 · Fabric Workspace &amp; Tenant Gate (<code>{esc(ws_name)}</code>)</div>
             <ul class="clean compact">
-              <li><strong>Click:</strong> Workspaces → <code>{esc(ws_name)}</code> → <strong>Workspace Settings → License info</strong>.</li>
-              <li><strong>Speak about:</strong> Dedicated <strong>Fabric F8 capacity</strong> governs all batch, streaming, ontology, and AI agent items in one security boundary.</li>
+              <li><strong>Verify once:</strong> <strong>OneLake catalog → Govern → Configurations → Tenant settings</strong> — ensure <strong>Ontology (preview)</strong> &amp; <strong>Copilot</strong> are <strong>Enabled</strong>.</li>
+              <li><strong>Click:</strong> Workspaces → <code>{esc(ws_name)}</code> → <strong>Workspace settings → Workspace type</strong> <em>(formerly License info)</em> — confirm dedicated <strong>Fabric F8 capacity</strong>.</li>
             </ul>
           </div>
           <div class="step-block">
-            <div class="step-title">Screen 2 · Schema-Enabled Lakehouse (<code>{esc(lh_name)}</code>)</div>
+            <div class="step-title">Screen 2 · Run Notebook 00 &amp; Inspect Lakehouse (<code>{esc(lh_name)}</code>)</div>
             <ul class="clean compact">
-              <li><strong>Click:</strong> Open <code>{esc(lh_name)}</code> → expand <strong>Tables → dbo</strong> → preview <code>data_verification</code> &amp; <code>shipment</code>.</li>
-              <li><strong>Speak about:</strong> <strong>7 operational Delta tables</strong> unified in OneLake (sites, products, batches, hubs, shipments, hospitals, orders) — zero brittle ETL copies [1].</li>
+              <li><strong>Build &amp; run:</strong> Create schema-enabled Lakehouse <code>{esc(lh_name)}</code> (if needed) → open <strong><code>00_generate_pharma_data</code></strong> → attach Lakehouse → click <strong>Run all</strong> (~90s).</li>
+              <li><strong>Click:</strong> Open <code>{esc(lh_name)}</code> → expand <strong>Tables → dbo</strong> → preview <code>data_verification</code> &amp; <code>shipment</code> (<strong>100k orders, 10k shipments, 200 hospitals, 1.5k batches</strong> [1]).</li>
             </ul>
           </div>
           <div class="step-block">
-            <div class="step-title">Screen 3 · Eventhouse KQL Database (<code>{esc(eh_name)}</code>)</div>
+            <div class="step-title">Screen 3 · Create Eventhouse, Run Notebook 01 &amp; Query KQL (<code>{esc(eh_name)}</code>)</div>
             <ul class="clean compact">
-              <li><strong>Click:</strong> Open <code>{esc(eh_name)}</code> → <strong>Explore your data</strong> → run KQL filter: <code>ColdChainTelemetry | where TemperatureC &gt; 8.0 or ConfidenceScore &lt; 0.70</code>.</li>
-              <li><strong>Speak about:</strong> Live IoT sensors catch <strong>SHP-9002 at 11.4°C</strong> with degraded sensor confidence (<strong>0.42</strong>) in sub-second KQL queries.</li>
+              <li><strong>Build &amp; run:</strong> Click <strong>+ New item → Eventhouse</strong> named <code>{esc(eh_name)}</code> → open <strong><code>01_load_eventhouse_telemetry</code></strong> (auto-discovers Query URI!) → run the <strong>2 baseline cells</strong> (<strong>1,000,000 IoT rows</strong>; hold final Live Trigger cell).</li>
+              <li><strong>Click:</strong> Open embedded <strong><code>{esc(eh_name)}_queryset</code></strong> <em>(or table → <strong>Query with code</strong>)</em> → run: <code>ColdChainTelemetry | where TemperatureC &gt; 8.0 or ConfidenceScore &lt; 0.70</code> (catches <strong>SHP-9002 at 11.4°C / 0.42</strong>).</li>
             </ul>
           </div>
         </div>
@@ -779,12 +779,12 @@ uv run --with-requirements requirements.txt python 04_evaluate_and_guardrails.py
       {SVG_NOTEBOOKS_DATA}
       <div class="grid-2-equal" style="margin-top:12px;">
         <ul class="clean compact">
-          <li><strong>Why deterministic data matters:</strong> Every attendee generates the exact same <strong>3 excursions</strong> (<code>SHP-9002</code>, <code>SHP-9005</code>, <code>SHP-9009</code>) for repeatable multi-hop queries.</li>
+          <li><strong>Run Notebook 00:</strong> Attach <code>{esc(lh_name)}</code> as default Lakehouse → click <strong>Run all</strong> to generate all <strong>7 tables + <code>dbo.data_verification</code></strong> (exact <strong>3 excursions</strong>: <code>SHP-9002</code>, <code>SHP-9005</code>, <code>SHP-9009</code>).</li>
           <li><strong>Auditable verification:</strong> <code>dbo.data_verification</code> immediately proves row counts and anomaly counts before ontology creation.</li>
         </ul>
         <ul class="clean compact">
-          <li><strong>Zero hardcoded keys:</strong> Eventhouse ingestion uses Fabric's built-in <code>mssparkutils.credentials.getToken()</code> Entra identity.</li>
-          <li><strong>Live demo trigger:</strong> Running <strong>Cell 4</strong> injects a fresh <strong>12.6°C / 0.38</strong> spike live to watch the <strong>Operations Agent</strong> react.</li>
+          <li><strong>Run Notebook 01:</strong> Leave <code>KUSTO_URI = ""</code> to <strong>auto-discover</strong> <code>{esc(eh_name)}</code> → run the <strong>2 baseline cells</strong> (ingests <strong>1,000,000 IoT rows</strong> via Entra identity — zero keys).</li>
+          <li><strong>Live demo trigger:</strong> Save the final <strong>Live Demo Trigger</strong> cell — run it during Screen 6 to inject <strong>12.6°C / 0.38</strong> for the <strong>Operations Agent</strong>.</li>
         </ul>
       </div>
       <div class="lead-bar"><strong>Leads Directly To:</strong> Infographic 2/2 — how <strong>Notebook 02</strong> converts those 7 flat relational Delta tables into a governed <strong>Fabric IQ Ontology &amp; Graph DB</strong> [2].</div>
@@ -802,12 +802,12 @@ uv run --with-requirements requirements.txt python 04_evaluate_and_guardrails.py
       {SVG_ONTOLOGY_GRAPH}
       <div class="grid-2-equal" style="margin-top:10px;">
         <ul class="clean compact">
-          <li><strong>Business vocabulary, not table names:</strong> Entities carry explicit keys, display properties, and typed bindings to <code>dbo.*</code> Delta tables [2].</li>
-          <li><strong>Repeatable CI/CD asset:</strong> Same ontology definition ships as portable <strong>RDF/XML</strong> (<code>contoso-pharma-ontology.rdf</code>) for Microsoft Ontology Playground.</li>
+          <li><strong>Run Notebook 02:</strong> Open <strong><code>02_create_pharma_ontology</code></strong> → attach <code>{esc(lh_name)}</code> → click <strong>Run all</strong> to deploy all <strong>7 entities &amp; 7 relationships</strong> via REST API [2].</li>
+          <li><strong>Graph is automatic:</strong> Fabric creates the ontology's <strong>Graph model</strong> item in the workspace (name contains <code>_graph_</code>); allow a few minutes for data to load [2].</li>
         </ul>
         <ul class="clean compact">
           <li><strong>Why Graph beats 6-table SQL joins:</strong> Multi-hop blast-radius questions execute in <strong>1 readable GQL pattern</strong>—reproducible for GMP audits.</li>
-          <li><strong>Zero hallucinated joins:</strong> Relationships (<code>shipped_in</code>, <code>fulfilled_by</code>, <code>ordered_by</code>) lock join keys deterministically.</li>
+          <li><strong>Shared context for agents:</strong> Relationships (<code>shipped_in</code>, <code>fulfilled_by</code>, <code>ordered_by</code>) give agents the join keys as context; always check the generated query (also ships as portable <strong>RDF/XML</strong>).</li>
         </ul>
       </div>
       <div class="lead-bar"><strong>Leads Directly To:</strong> Live switch back to <strong>Microsoft Fabric Portal</strong> → inspect <code>{esc(ont_name)}</code> visual canvas, run 4-hop GQL, and fire the Operations Agent!</div>
@@ -827,22 +827,22 @@ uv run --with-requirements requirements.txt python 04_evaluate_and_guardrails.py
           <div class="step-block">
             <div class="step-title">Screen 4 · Visual Ontology Canvas (<code>{esc(ont_name)}</code>)</div>
             <ul class="clean compact">
-              <li><strong>Click:</strong> Open <code>{esc(ont_name)}</code> → click <strong>Shipment</strong> → show bound Lakehouse columns &amp; outgoing edges.</li>
+              <li><strong>Click:</strong> Open <code>{esc(ont_name)}</code> → select <strong>Shipment</strong> in the Explorer (canvas shows it with <code>fulfilled_by</code>, <code>shipped_in</code>, <code>routed_through</code>) → <strong>View Entity Type details</strong> → <strong>Configure</strong> tab (bound Lakehouse columns, relationships) and <strong>Instances</strong> tab (live rows) [2].</li>
               <li><strong>Speak about:</strong> <strong>One shared business definition</strong> — agents never confuse a Manufacturing Site with a Distribution Hub.</li>
             </ul>
           </div>
           <div class="step-block">
             <div class="step-title">Screen 5 · Graph Query Editor (4-Hop Blast Radius)</div>
             <ul class="clean compact">
-              <li><strong>Click:</strong> Ontology toolbar → <strong>Graph Query</strong> → execute the 4-hop GQL snippet on the right.</li>
+              <li><strong>Click:</strong> Open the ontology's <strong>Graph model</strong> item (name contains <code>_graph_</code>) → <strong>Query</strong> mode → <strong>Query builder → Code editor</strong> → paste the query → <strong>Run query</strong> → expect <strong>5 rows</strong> (3 excursion shipments, 4 Tier-1 hospitals) [2].</li>
               <li><strong>Speak about:</strong> <strong>Deterministic &amp; auditable</strong> — same query returns the exact same Tier-1 hospitals every run (critical for regulatory audits).</li>
             </ul>
           </div>
           <div class="step-block">
-            <div class="step-title">Screen 6 · Operations Agent (<code>{esc(oa_name)}</code>)</div>
+            <div class="step-title">Screen 6 · Build &amp; Run Operations Agent (<code>{esc(oa_name)}</code>)</div>
             <ul class="clean compact">
-              <li><strong>Click:</strong> Open <code>{esc(oa_name)}</code> → show monitoring rules (<code>&gt;8.0°C</code>, <code>&lt;2.0°C</code>, <code>Confidence &lt; 0.70</code>) → run <strong>Cell 4</strong> in Notebook 01 → open <strong>Monitor / Runs</strong> [4].</li>
-              <li><strong>Speak about:</strong> Continuous 24/7 watch detects the <strong>12.6°C</strong> excursion within seconds and alerts Teams automatically.</li>
+              <li><strong>Build &amp; start:</strong> <strong>+ New item → Operations agent</strong> (<code>{esc(oa_name)}</code>) → connect <code>{esc(eh_name)}</code> → paste rules (<code>&gt;8.0°C</code>, <code>&lt;2.0°C</code>, <code>Conf &lt;0.70</code>) → <strong>Save → Generate Playbook → Start</strong> [4].</li>
+              <li><strong>Trigger &amp; monitor:</strong> Run the <strong>Live Demo Trigger</strong> cell in Notebook 01 → open <strong>Activity log</strong> (evaluates on a <strong>5-minute cadence</strong> and alerts Teams).</li>
             </ul>
           </div>
         </div>
@@ -869,7 +869,7 @@ ORDER BY s.maxRecordedTempC DESC</pre>
           </table>
         </div>
       </div>
-      <div class="lead-bar"><strong>Transition to Next Slide:</strong> Show how business users ask these same 4-hop questions in plain English via the <strong>Fabric Data Agent</strong> — first inspect its AI Instructions &amp; Prompts anatomy!</div>
+      <div class="lead-bar"><strong>Transition to Next Slide:</strong> Show how business users ask the same questions in plain English via the <strong>Fabric Data Agent</strong> — first inspect its AI Instructions &amp; Prompts anatomy!</div>
     """
     pages.append(("normal", p_a4))
 
@@ -890,7 +890,7 @@ ORDER BY s.maxRecordedTempC DESC</pre>
               <tr><td><strong>Entity Map</strong></td><td>Defines all 7 entities &amp; exact field semantics (<code>sterileCertified</code>, <code>qaStatus</code>)</td><td>Prevents schema confusion across sites &amp; hubs</td></tr>
               <tr><td><strong>Excursion Rule</strong></td><td>Flags <code>excursionFlag = 'YES'</code> OR <code>maxRecordedTempC &gt; maxTempC</code></td><td>Always reports recorded °C vs allowed ceiling</td></tr>
               <tr><td><strong>Safety Gate</strong></td><td>Forbids shipping <code>Quarantined</code> or <code>UnderInvestigation</code> lots</td><td>Surfaces mandatory QA hold warning automatically</td></tr>
-              <tr><td><strong>Anti-Hallucination</strong></td><td>Strict zero-speculation rule when query returns 0 rows</td><td>Builds executive trust; expands transparent GQL trace</td></tr>
+              <tr><td><strong>Anti-Hallucination</strong></td><td>Strict zero-speculation rule when query returns 0 rows</td><td>Builds executive trust; expand <strong>Steps</strong> for generated query</td></tr>
             </tbody>
           </table>
         </div>
@@ -899,7 +899,7 @@ ORDER BY s.maxRecordedTempC DESC</pre>
           <table class="editorial">
             <thead><tr><th>Prompt</th><th>Purpose &amp; Talking Point</th><th>Leads Next →</th></tr></thead>
             <tbody>
-              <tr><td><strong>P1 · Blast Radius</strong></td><td><em>"Which Tier-1 hospitals have Critical orders hit by excursions?"</em> — <strong>5-hop traversal</strong></td><td>Expand generated query trace live!</td></tr>
+              <tr><td><strong>P1 · Blast Radius</strong></td><td><em>"Which Tier-1 hospitals have Critical orders hit by excursions?"</em> — <strong>multi-table join</strong></td><td>Expand <strong>Steps</strong> (generated query) live!</td></tr>
               <tr><td><strong>P2 · Plant Yield</strong></td><td><em>"Compare yield % &amp; QA status across domestic sites"</em> — surfaces <code>BATCH-26-102</code> (91.2%)</td><td>Shows clean site vs hub separation</td></tr>
               <tr><td><strong>P3 · Carrier Risk</strong></td><td><em>"Which carriers had excursions &amp; via which hubs?"</em> — isolates 3-strike carrier</td><td>Sets up SOP probation rule</td></tr>
               <tr><td><strong>P5 · Bridge Trap</strong></td><td><em>"Per SOP-CC-001, what is the mandatory quarantine window &amp; regulatory deadline?"</em></td><td><strong>Hits structured boundary → Pivot to Foundry IQ!</strong></td></tr>
@@ -907,7 +907,7 @@ ORDER BY s.maxRecordedTempC DESC</pre>
           </table>
         </div>
       </div>
-      <div class="lead-bar"><strong>Live Demo Sequence:</strong> Open <code>{esc(da_name)}</code> → paste <strong>P1</strong> (expand query trace) → paste <strong>P5</strong> (watch it cleanly stop at the SOP boundary) → <strong>Click Publish</strong> → Switch to <strong>Part II: Foundry IQ!</strong></div>
+      <div class="lead-bar"><strong>Live Build &amp; Demo Sequence:</strong> <strong>+ New item → Data agent</strong> (<code>{esc(da_name)}</code>) → add <code>{esc(ont_name)}</code> + paste <code>ai-instructions.md</code> → paste <strong>P1</strong> (expand <strong>Steps</strong>) → paste <strong>P5</strong> (hits SOP boundary) → <strong>Publish</strong> → Switch to <strong>Foundry IQ!</strong></div>
     """
     pages.append(("normal", p_a5))
 
@@ -924,21 +924,21 @@ ORDER BY s.maxRecordedTempC DESC</pre>
           <div class="step-block">
             <div class="step-title">Screen 1 · Microsoft Foundry Project (<code>{esc(proj_name)}</code>)</div>
             <ul class="clean compact">
-              <li><strong>Click:</strong> <code>ai.azure.com</code> → Project <code>{esc(proj_name)}</code> → <strong>Models + endpoints</strong>.</li>
+              <li><strong>Click:</strong> <code>ai.azure.com</code> → Project <code>{esc(proj_name)}</code> → <strong>Build → Models</strong> <em>(classic: Models + endpoints)</em>.</li>
               <li><strong>Speak about:</strong> <code>gpt-4.1</code> (orchestration) + <code>text-embedding-3-large</code> (3072-dim vectors), deployed with <strong><code>disableLocalAuth: true</code></strong> (zero API keys) [9].</li>
             </ul>
           </div>
           <div class="step-block">
             <div class="step-title">Screen 2 · Foundry IQ Knowledge Base (<code>{esc(kb_name)}</code>)</div>
             <ul class="clean compact">
-              <li><strong>Click:</strong> Left nav → <strong>Knowledge</strong> → select AI Search → show <code>{esc(kb_name)}</code> &amp; index <code>{esc(idx_name)}</code>.</li>
+              <li><strong>Click:</strong> <strong>Build → Knowledge</strong> → select AI Search → show <code>{esc(kb_name)}</code> &amp; index <code>{esc(idx_name)}</code>.</li>
               <li><strong>Speak about:</strong> <strong>Agentic Retrieval</strong> plans sub-queries, runs hybrid vector + semantic search across <strong>5 SOPs (17 chunks)</strong>, and synthesizes cited answers [5].</li>
             </ul>
           </div>
           <div class="step-block">
             <div class="step-title">Screen 3 · Connected Resources (Fabric IQ Federation)</div>
             <ul class="clean compact">
-              <li><strong>Click:</strong> <strong>Management center → Connected resources</strong> → show Azure AI Search + <strong>Microsoft Fabric Data Agent</strong> link.</li>
+              <li><strong>Click:</strong> <strong>Manage → Project details → Connected resources</strong> <em>(classic: Management center)</em> → show AI Search + <strong>Fabric IQ / Data Agent</strong> link.</li>
               <li><strong>Speak about:</strong> <strong>Identity passthrough</strong> enforces the signed-in user's OneLake RBAC — agents never leak unauthorized rows.</li>
             </ul>
           </div>
@@ -966,9 +966,9 @@ ORDER BY s.maxRecordedTempC DESC</pre>
     # STREAM B · PAGE B2: SCREEN-SHARE SLIDE — AGENT YAML ANATOMY
     # -------------------------------------------------------------------------
     p_b2 = f"""
-      <div class="kicker">SCREEN-SHARE SLIDE · FOUNDRY AGENT YAML ANATOMY (L300 EXERCISES 4 &amp; 5)</div>
-      <h2>Declarative Multi-Agent Workflow &amp; Supervisor YAML Explained</h2>
-      <p class="subtitle">Foundry workflows run as declarative YAML on Microsoft Agent Framework Hosted Agents (post-Dec 1, 2026 standard) [6][8].</p>
+      <div class="kicker">SCREEN-SHARE SLIDE · FOUNDRY AGENT ARCHITECTURE SPEC (L300 EXERCISES 4 &amp; 5)</div>
+      <h2>Multi-Agent Workflow Blueprint &amp; Supervisor Spec Explained</h2>
+      <p class="subtitle">Post–Dec 1, 2026 standard: code-based orchestration on Microsoft Agent Framework Hosted Agents (YAML serves as a Git-versioned design spec) [6][8].</p>
       <hr class="divider"/>
       <div class="grid-2-code">
         <div>
@@ -1120,16 +1120,16 @@ guardrails:
             </ul>
           </div>
           <div class="step-block">
-            <div class="step-title">Screen 5 · Foundry Portal → Guardrails + Controls</div>
+            <div class="step-title">Screen 5 · Foundry Portal → Build → Guardrails</div>
             <ul class="clean compact">
-              <li><strong>Click:</strong> <code>ai.azure.com</code> → <code>{esc(proj_name)}</code> → <strong>Guardrails + controls</strong>.</li>
+              <li><strong>Click:</strong> <code>ai.azure.com</code> → <code>{esc(proj_name)}</code> → <strong>Build → Guardrails</strong> <em>(classic: Guardrails + controls)</em>.</li>
               <li><strong>Speak about:</strong> Platform-level <strong>Prompt Shields</strong> + content filters enforce defense-in-depth alongside system instructions [8].</li>
             </ul>
           </div>
           <div class="step-block">
-            <div class="step-title">Screen 6 · Foundry Portal → Tracing &amp; Evaluation</div>
+            <div class="step-title">Screen 6 · Foundry Portal → Traces, Monitor &amp; Evaluations</div>
             <ul class="clean compact">
-              <li><strong>Click:</strong> Left nav → <strong>Tracing</strong> &amp; <strong>Evaluation</strong> → inspect groundedness, citation rate &amp; latency.</li>
+              <li><strong>Click:</strong> <strong>Build → Traces</strong> <em>(or <strong>Monitor</strong>)</em> &amp; <strong>Build → Evaluations</strong> → inspect groundedness, citation rate &amp; latency.</li>
               <li><strong>Speak about:</strong> Connects directly to <strong>EU GMP Annex 11 / 7-year audit retention</strong> and <strong>Agent 365</strong> governance [7].</li>
             </ul>
           </div>
@@ -1180,13 +1180,13 @@ guardrails:
           <h3>References</h3>
           <ul class="clean compact">
             <li><strong>[1]</strong> Microsoft Learn — <a href="https://learn.microsoft.com/en-us/fabric/iq/overview">Microsoft Fabric IQ Overview</a></li>
-            <li><strong>[2]</strong> Microsoft Learn — <a href="https://learn.microsoft.com/en-us/fabric/iq/ontology/overview">Fabric IQ Ontology &amp; Graph Concepts</a></li>
+            <li><strong>[2]</strong> Microsoft Learn — <a href="https://learn.microsoft.com/en-us/fabric/iq/ontology/old-experience/how-to-view-entity-type-details">Fabric IQ Ontology — Entity Type Details &amp; Graph Queries</a></li>
             <li><strong>[3]</strong> Microsoft Learn — <a href="https://learn.microsoft.com/en-us/fabric/data-science/concept-data-agent">Microsoft Fabric Data Agent Documentation</a></li>
-            <li><strong>[4]</strong> Microsoft Learn — <a href="https://learn.microsoft.com/en-us/fabric/real-time-intelligence/overview">Fabric Real-Time Intelligence &amp; Operations Agent</a></li>
+            <li><strong>[4]</strong> Microsoft Learn — <a href="https://learn.microsoft.com/en-us/fabric/real-time-intelligence/operations-agent">Fabric Real-Time Intelligence — Operations Agent</a></li>
             <li><strong>[5]</strong> Microsoft Learn — <a href="https://learn.microsoft.com/en-us/azure/search/agentic-retrieval-overview">Foundry IQ &amp; Azure AI Search Agentic Retrieval</a></li>
-            <li><strong>[6]</strong> Microsoft Learn — <a href="https://learn.microsoft.com/en-us/azure/foundry/agents/concepts/workflow">Microsoft Foundry Workflows &amp; Agent Framework YAML</a></li>
+            <li><strong>[6]</strong> Microsoft Learn — <a href="https://learn.microsoft.com/en-us/azure/foundry/agents/concepts/workflow">Microsoft Foundry Workflows &amp; Agent Framework Migration</a></li>
             <li><strong>[7]</strong> Microsoft Learn — <a href="https://learn.microsoft.com/en-us/azure/foundry/observability/how-to/trace-agent-setup">OpenTelemetry Multi-Agent Tracing in Microsoft Foundry</a></li>
-            <li><strong>[8]</strong> Microsoft Learn — <a href="https://learn.microsoft.com/en-us/azure/foundry/responsible-ai/openai/concepts/prompt-shields">Microsoft Foundry Guardrails, Prompt Shields &amp; Evals</a></li>
+            <li><strong>[8]</strong> Microsoft Learn — <a href="https://learn.microsoft.com/en-us/azure/foundry/guardrails/guardrails-overview">Microsoft Foundry Guardrails, Controls &amp; Evals</a></li>
             <li><strong>[9]</strong> Microsoft Learn — <a href="https://learn.microsoft.com/en-us/entra/identity/managed-identities-azure-resources/overview">Microsoft Entra ID Managed Identities &amp; Zero-Key Auth</a></li>
             <li><strong>[10]</strong> GitHub — <a href="https://github.com/threadkeeper/ai-immersion-session">Open-Source Workshop Repository (ai-immersion-session)</a></li>
           </ul>

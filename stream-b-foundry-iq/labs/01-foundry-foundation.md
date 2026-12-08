@@ -9,10 +9,10 @@
 
 1. Open [https://ai.azure.com](https://ai.azure.com) in your **InPrivate** browser signed in as `hackuser<NN>@contosopharma.onmicrosoft.com`.
 2. Open the shared Foundry Project inside resource group **`rg-pharma-ai-immersion`**.
-3. In the left navigation bar, select **Models + endpoints** and confirm both deployments are ready:
+3. Select **Build → Models** *(classic portal: **Models + endpoints**)* and confirm both deployments are ready:
    - **`gpt-4.1`** (or **`gpt-4o`** / **`gpt-5.4`** — check `.env` `AZURE_OPENAI_CHAT_DEPLOYMENT`) — Reasoning & Agent Orchestration
    - **`text-embedding-3-large`** — Vector embeddings for Foundry IQ semantic retrieval
-4. Select **Management center → Connected resources** and verify the connection to the shared **Azure AI Search** service (`disableLocalAuth: true`, Managed Identity authentication).
+4. Select **Manage → Project details → Connected resources** *(classic portal: **Management center → Connected resources**)* and verify the connection to the shared **Azure AI Search** service (`disableLocalAuth: true`, Managed Identity authentication).
 
 ---
 

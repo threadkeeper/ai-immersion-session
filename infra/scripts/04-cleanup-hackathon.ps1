@@ -38,9 +38,10 @@ az group delete --name $ResourceGroup --yes --no-wait
 
 if ($DeleteUsers) {
     Write-Host "Deleting attendee Entra ID accounts (${UserPrefix}01..${UserPrefix}10)..." -ForegroundColor Yellow
+    $escapedPrefix = [regex]::Escape($UserPrefix)
     $users = (az rest --method get --url "https://graph.microsoft.com/v1.0/users?`$select=id,userPrincipalName&`$top=999" -o json | ConvertFrom-Json).value
     foreach ($u in $users) {
-        if ($u.userPrincipalName -match "^${UserPrefix}\d+@") {
+        if ($u.userPrincipalName -match "^${escapedPrefix}(0[1-9]|10)@") {
             Write-Host "  Deleting user: $($u.userPrincipalName)"
             az ad user delete --id $u.id
         }

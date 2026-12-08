@@ -1,0 +1,61 @@
+kind: workflow
+trigger:
+  kind: OnConversationStart
+  id: trigger_wf
+  actions:
+    - kind: SetVariable
+      id: action-1768237669100
+      variable: Local.Var2679
+      value: =System.LastMessage
+    - kind: InvokeAzureAgent
+      id: action-1768237693978
+      agent:
+        name: Retail-Routing-Classifier-Agent
+      input:
+        messages: =System.LastMessage
+      output:
+        autoSend: true
+        messages: Local.Var5755
+    - kind: ConditionGroup
+      conditions:
+        - condition: =Last(Local.Var5755).Text = "Retail-Sales-Associate-Agent"
+          actions:
+            - kind: InvokeAzureAgent
+              id: action-1768237857121
+              agent:
+                name: Retail-Sales-Associate-Agent
+              input:
+                messages: =System.LastMessage
+              output:
+                autoSend: true
+          id: if-action-1768237712578-0
+        - condition: =Last(Local.Var5755).Text = "Retail-Rewards-Campaign-Agent"
+          actions:
+            - kind: InvokeAzureAgent
+              id: action-1768237897049
+              agent:
+                name: Retail-Rewards-Campaign-Agent
+              input:
+                messages: =System.LastMessage
+              output:
+                autoSend: true
+          id: if-action-1768237712578-0p9xo7ga
+        - condition: =Last(Local.Var5755).Text = "Retail-Inventory-Agent"
+          actions:
+            - kind: InvokeAzureAgent
+              id: action-1768237934785
+              agent:
+                name: Retail-Inventory-Agent
+              input:
+                messages: =System.LastMessage
+              output:
+                autoSend: true
+          id: if-action-1768237712578-ma22fceo
+      id: action-1768237712578
+      elseActions:
+        - kind: SendActivity
+          activity: " "
+          id: action-1768238054760
+id: ""
+name: FoundryIQ-Workflow
+description: ""

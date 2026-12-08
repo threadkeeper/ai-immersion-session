@@ -1,0 +1,74 @@
+# ==============================================================================
+# Contoso Pharma — Supervisor Routing Workflow (design spec, runs code-first)
+# ------------------------------------------------------------------------------
+# The supervisor agent classifies the request and returns ONE specialist name.
+# A ConditionGroup then invokes that specialist. Every hop is a real Foundry agent:
+#   Pharma-Supervisor-Agent -> Cold-Chain-Agent | GMP-Regulatory-Agent | Supply-Allocation-Agent
+#
+# Execution after the Dec 1, 2026 retirement of the in-portal workflow designer:
+#   python stream-b-foundry-iq/src/06_run_agent_workflow.py
+# (same routing logic, calls the agents above through the Foundry Responses API)
+# ==============================================================================
+kind: workflow
+trigger:
+  kind: OnConversationStart
+  id: trigger_pharma_routing
+  actions:
+    - kind: SetVariable
+      id: capture_input
+      variable: Local.UserPrompt
+      value: =System.LastMessage
+
+    - kind: InvokeAzureAgent
+      id: route_with_supervisor
+      agent:
+        name: Pharma-Routing-Classifier-Agent
+      input:
+        messages: =System.LastMessage
+      output:
+        autoSend: false
+        messages: Local.RouteDecision
+
+    - kind: ConditionGroup
+      id: route_to_specialist
+      conditions:
+        - condition: =Last(Local.RouteDecision).Text = "Pharma-Cold-Chain-Agent"
+          id: branch_cold_chain
+          actions:
+            - kind: InvokeAzureAgent
+              id: invoke_cold_chain
+              agent:
+                name: Pharma-Cold-Chain-Agent
+              input:
+                messages: =System.LastMessage
+              output:
+                autoSend: true
+        - condition: =Last(Local.RouteDecision).Text = "Pharma-GMP-Regulatory-Agent"
+          id: branch_gmp_regulatory
+          actions:
+            - kind: InvokeAzureAgent
+              id: invoke_gmp_regulatory
+              agent:
+                name: Pharma-GMP-Regulatory-Agent
+              input:
+                messages: =System.LastMessage
+              output:
+                autoSend: true
+        - condition: =Last(Local.RouteDecision).Text = "Pharma-Supply-Allocation-Agent"
+          id: branch_supply_allocation
+          actions:
+            - kind: InvokeAzureAgent
+              id: invoke_supply_allocation
+              agent:
+                name: Pharma-Supply-Allocation-Agent
+              input:
+                messages: =System.LastMessage
+              output:
+                autoSend: true
+      elseActions:
+        - kind: SendActivity
+          id: fallback_no_route
+          activity: "Unable to route. Ask about a cold-chain excursion, batch release / regulatory deadlines, or hospital supply allocation."
+id: ""
+name: contoso-pharma-routing-workflow
+description: "Routes a Contoso Pharma request from the Supervisor to the Cold-Chain, GMP/Regulatory or Supply Allocation specialist."

@@ -330,6 +330,14 @@ def sync_to_fabric_onelake(req: FabricSyncRequest) -> dict[str, Any]:
     base_url = f"https://onelake.dfs.fabric.microsoft.com/{ws}/{lh}/{rel_path}"
     headers = {"Authorization": f"Bearer {token}", "x-ms-version": "2023-11-03"}
 
+    # 0. Ensure parent directory exists in OneLake DFS
+    if "/" in rel_path:
+        parent_dir = rel_path.rsplit("/", 1)[0]
+        dir_url = f"https://onelake.dfs.fabric.microsoft.com/{ws}/{lh}/{parent_dir}"
+        r0 = requests.put(f"{dir_url}?resource=directory", headers=headers, timeout=30)
+        if r0.status_code not in (200, 201, 409):
+            raise HTTPException(status_code=r0.status_code, detail=f"OneLake directory create failed ({r0.status_code}): {r0.text[:300]}")
+
     # 1. Create file in OneLake DFS
     r1 = requests.put(f"{base_url}?resource=file", headers=headers, timeout=30)
     if r1.status_code not in (200, 201):

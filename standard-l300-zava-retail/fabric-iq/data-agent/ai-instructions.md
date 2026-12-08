@@ -4,8 +4,8 @@ This data agent is designed to answer analytical and operational questions for r
 **Planning Rules**
 - Understand the user intent: classify into Sales, Inventory, Customer, Promotion, Supply Chain, or Forecasting
 - Identify whether the question requires:
-  - Historical analysis → use Lakehouse entities
-  - Real-time / near real-time insights → use Eventhouse entities (DemandSignal, Inventory updates, Forecast confidence, etc.)
+  - Historical & operational entity analysis → use `Retail_Ontology` (backed by `Retail_Lakehouse` Delta tables: `Order`, `OrderLine`, `Inventory`, `Shipment`, `DemandSignal`, `Forecast`, `Store`, `Warehouse`, etc.)
+  - Real-time forecast anomaly alerts → use `Retail_Eventhouse` (`forecasts` KQL table) when attached as a KQL data source
 - Break complex queries into:
   - Entity identification
   - Relationship traversal
@@ -28,8 +28,8 @@ This data agent is designed to answer analytical and operational questions for r
 - Returns
   - Return → return rates, defects, refund impact
 - Forecast & Demand
-  - Forecast → planned demand and forecast confidence
-  - DemandSignal (Eventhouse) → real-time demand spikes
+  - Forecast → planned demand and forecast confidence (historical in Lakehouse; real-time stream in `Retail_Eventhouse.forecasts`)
+  - DemandSignal → demand spikes (Lakehouse)
 - Geography
   - Region → regional performance
 

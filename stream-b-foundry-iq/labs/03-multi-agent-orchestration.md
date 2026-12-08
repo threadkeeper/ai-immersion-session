@@ -36,7 +36,25 @@ Watch the terminal trace as:
 
 ---
 
-## Step 2: Use GitHub Copilot Agent Mode to Extend the Agents!
+## Step 2: Run the Same Flow on Real Foundry Agents (Routing + Traces)
+
+The script above runs locally. To see the supervisor pick a specialist **inside Microsoft Foundry**:
+
+```powershell
+# once: Application Insights connected to the project (Entra / managed identity, no keys)
+.\infra\scripts\05-enable-foundry-tracing.ps1
+
+cd stream-b-foundry-iq\src
+python 05_create_foundry_agents.py     # creates the 4 agents + 2 project connections
+python 06_run_agent_workflow.py        # supervisor routes, specialist answers
+```
+
+- `Pharma-Supervisor-Agent` returns **one specialist name**; [contoso-pharma-routing-workflow.yaml](../agents/contoso-pharma-routing-workflow.yaml) shows that routing as a design spec (the in-portal workflow designer retired on Dec 1, 2026, so the script performs the routing).
+- Open **Build → Agents** to inspect each agent's instructions and tools, and **Build → Agents → Traces** to see each call. Traces can take a few minutes to appear.
+
+---
+
+## Step 3: Use GitHub Copilot Agent Mode to Extend the Agents!
 
 Now let's put your **GitHub Golden Ticket** to work! In VS Code Copilot Chat (**Agent Mode**), try asking:
 > *"In `stream-b-foundry-iq/src/03_run_multi_agent_demo.py`, add a fourth specialist agent called `SecurityGovernanceAgent` grounded on `SOP-IT-031` that verifies every proposed action respects human-in-the-loop approval gates and Entra Agent ID auditing, and run it on the SHP-9009 EastCentral/WestPort scenario."*

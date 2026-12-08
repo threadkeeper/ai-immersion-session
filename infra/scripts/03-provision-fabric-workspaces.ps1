@@ -88,7 +88,7 @@ function Ensure-RoleAssignment {
 # 1. Create Instructor Demo Workspace
 $demoWsId = Ensure-Workspace -Name $DemoWorkspaceName -Description "Contoso Pharma IT AI Immersion — Instructor Live Demo Workspace (Fabric IQ)"
 
-# 2. Seed Demo Lakehouse + 3 Notebooks inside Demo Workspace
+# 2. Seed Demo Lakehouse + Eventhouse + 3 Notebooks inside Demo Workspace
 $demoItems = (Invoke-FabricApi -Method GET -Path "/workspaces/$demoWsId/items").value
 $lh = $demoItems | Where-Object { $_.type -eq "Lakehouse" -and $_.displayName -eq "Contoso_Pharma_Lakehouse" } | Select-Object -First 1
 if (-not $lh) {
@@ -99,22 +99,41 @@ if (-not $lh) {
         creationPayload = @{ enableSchemas = $true }
     } | Out-Null
     Start-Sleep -Seconds 5
+    $demoItems = (Invoke-FabricApi -Method GET -Path "/workspaces/$demoWsId/items").value
+    $lh = $demoItems | Where-Object { $_.type -eq "Lakehouse" -and $_.displayName -eq "Contoso_Pharma_Lakehouse" } | Select-Object -First 1
+}
+
+$eh = $demoItems | Where-Object { $_.type -eq "Eventhouse" -and $_.displayName -eq "ContosoColdChainEH" } | Select-Object -First 1
+if (-not $eh) {
+    Write-Host "[CREATE] Eventhouse 'ContosoColdChainEH' in $DemoWorkspaceName..." -ForegroundColor Green
+    Invoke-FabricApi -Method POST -Path "/workspaces/$demoWsId/eventhouses" -Body @{
+        displayName = "ContosoColdChainEH"
+        description = "Contoso Pharma Real-Time Cold-Chain IoT Telemetry Eventhouse"
+    } | Out-Null
+    Start-Sleep -Seconds 8
+    $demoItems = (Invoke-FabricApi -Method GET -Path "/workspaces/$demoWsId/items").value
 }
 
 $nbFolder = Join-Path $repoRoot "stream-a-fabric-iq\notebooks"
 foreach ($nbFile in Get-ChildItem $nbFolder -Filter "*.ipynb" | Sort-Object Name) {
     $nbName = [System.IO.Path]::GetFileNameWithoutExtension($nbFile.Name)
-    $existingNb = $demoItems | Where-Object { $_.type -eq "Notebook" -and $_.displayName -eq $nbName } | Select-Object -First 1
-    if ($existingNb) {
-        Write-Host "[EXISTS] Notebook '$nbName' in $DemoWorkspaceName" -ForegroundColor Yellow
-        continue
+    # Inject default Lakehouse metadata so notebooks run with zero manual attachment
+    $nbObj = Get-Content $nbFile.FullName -Raw -Encoding UTF8 | ConvertFrom-Json
+    if ($lh) {
+        $lhDep = @{
+            lakehouse = @{
+                default_lakehouse                = $lh.id
+                default_lakehouse_name           = $lh.displayName
+                default_lakehouse_workspace_id   = $demoWsId
+                known_lakehouses                 = @(@{ id = $lh.id })
+            }
+        }
+        $nbObj.metadata | Add-Member -NotePropertyName "dependencies" -NotePropertyValue $lhDep -Force
     }
-    Write-Host "[UPLOAD] Notebook '$nbName' into $DemoWorkspaceName..." -ForegroundColor Green
-    $b64 = [Convert]::ToBase64String([System.IO.File]::ReadAllBytes($nbFile.FullName))
-    Invoke-FabricApi -Method POST -Path "/workspaces/$demoWsId/items" -Body @{
-        displayName = $nbName
-        type        = "Notebook"
-        definition  = @{
+    $nbBytes = [System.Text.Encoding]::UTF8.GetBytes(($nbObj | ConvertTo-Json -Depth 30))
+    $b64 = [Convert]::ToBase64String($nbBytes)
+    $defBody = @{
+        definition = @{
             format = "ipynb"
             parts  = @(
                 @{
@@ -124,7 +143,17 @@ foreach ($nbFile in Get-ChildItem $nbFolder -Filter "*.ipynb" | Sort-Object Name
                 }
             )
         }
-    } | Out-Null
+    }
+    $existingNb = $demoItems | Where-Object { $_.type -eq "Notebook" -and $_.displayName -eq $nbName } | Select-Object -First 1
+    if ($existingNb) {
+        Write-Host "[UPDATE] Notebook '$nbName' in $DemoWorkspaceName..." -ForegroundColor Cyan
+        Invoke-FabricApi -Method POST -Path "/workspaces/$demoWsId/items/$($existingNb.id)/updateDefinition" -Body $defBody | Out-Null
+    } else {
+        Write-Host "[UPLOAD] Notebook '$nbName' into $DemoWorkspaceName..." -ForegroundColor Green
+        $defBody["displayName"] = $nbName
+        $defBody["type"] = "Notebook"
+        Invoke-FabricApi -Method POST -Path "/workspaces/$demoWsId/items" -Body $defBody | Out-Null
+    }
     Start-Sleep -Seconds 2
 }
 

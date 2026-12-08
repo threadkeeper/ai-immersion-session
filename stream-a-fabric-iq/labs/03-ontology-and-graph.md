@@ -32,16 +32,17 @@ Instead of clicking through 70+ manual UI fields, the notebook constructs the co
 ## Step 2: Inspect the Ontology Canvas in Fabric
 
 1. Return to your workspace and open **`ContosoPharmaSupplyChainOntology`**.
-2. Explore the **Visual Model** canvas—verify all 7 entities and 7 relationship arrows are connected cleanly.
-3. Click on **`Shipment`** → inspect its bound columns (`shipmentId`, `maxRecordedTempC`, `excursionFlag`, `carrierName`) and its incoming/outgoing relationships (`shipped_in`, `routed_through`, `fulfilled_by`).
+2. In the **Explorer** pane, confirm the **7 entity types** are listed: `ManufacturingSite`, `Product`, `ProductionBatch`, `DistributionHub`, `Shipment`, `HospitalCustomer`, `CustomerOrder`.
+3. Select **`Shipment`**. The canvas shows it with its direct links only (`fulfilled_by`, `shipped_in`, `routed_through`); select another entity type in the Explorer to see its links.
+4. With **`Shipment`** selected, click **View Entity Type details** → **Configure** tab to inspect the bound columns (`shipmentId`, `maxRecordedTempC`, `excursionFlag`, `carrierName`) and relationships; open the **Instances** tab to see live rows.
 
-> **Note on Graph Build Timing:** Fabric automatically builds the backing **Graph Database** for your Ontology in the background. On an F8/F16 capacity this typically takes **5–12 minutes**. While yours builds, you can either inspect the instructor's pre-built ontology in `ws-pharma-demo-fabric-iq` or move ahead to create your Data Agent shell in Exercise 04!
+> **Old vs new ontology experience:** The notebook deploys the **old (JSON) experience**, which Microsoft retires on **Jan 31, 2027**. Fabric creates its **Graph model** item automatically (name contains `_graph_`); allow a few minutes for data to load. If you click **Create copy** in the banner to move to the **new experience**, graph is opt-in instead: **Home → Manage → Graph → Materialize**, then wait for **Graph materialized / Complete**.
 
 ---
 
 ## Step 3: Run Multi-Hop GQL Queries
 
-1. Once the ontology graph status shows **Ready / Completed**, open the **Graph Query** editor from the Ontology toolbar.
+1. Open the ontology's **Graph model** item from your workspace (name contains `_graph_`) → **Query** mode → **Query builder → Code editor**. *(Alternative: select an entity type → **View Entity Type details** → **Overview** tab → **Expand** the graph tile.)*
 2. Copy and run the **4-hop Blast-Radius query** from [`ontology/gql-sample-queries.md`](../ontology/gql-sample-queries.md):
 
 ```gql

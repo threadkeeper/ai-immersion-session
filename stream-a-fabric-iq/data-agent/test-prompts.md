@@ -9,7 +9,7 @@ Use these prompts during **Part B.1 (Live Deep Dive)** and **Exercise 4** to tes
 > *"Which Tier-1 hospitals have Critical or High priority orders affected by cold-chain temperature excursions? For each affected order, show the hospital, product, peak recorded temperature vs allowed max temperature, batch QA status, and manufacturing site."*
 
 **What to point out live:**
-- The Data Agent translates natural language directly against your **Ontology entities & relationships** (5 hops: `HospitalCustomer ← CustomerOrder → Shipment ← ProductionBatch → Product` + `ManufacturingSite`).
+- The ontology gives the agent **context** (entities, relationships, bindings). The agent then writes a **source-native query**, normally **SQL** against the lakehouse tables, joining `HospitalCustomer ← CustomerOrder → Shipment ← ProductionBatch → Product` + `ManufacturingSite`. Expand **Steps** to show it.
 - It surfaces exact excursions (e.g., `SHP-9002`, `SHP-9005`, `SHP-9009`) affecting Tier-1 hospitals such as **Northstar General Hospital** and **Harbor Central Medical Center**, together with peak temperatures (`11.4°C`, `12.8°C`, `10.2°C`) vs the `8.0°C` sterile cold-chain ceiling!
 
 ---

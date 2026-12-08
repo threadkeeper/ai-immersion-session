@@ -27,8 +27,8 @@ This script runs **4 critical pharma safety & security checks**:
 ## Step 2: Inspect Traces & Safety Policies in Microsoft Foundry
 
 1. Open [https://ai.azure.com](https://ai.azure.com) → your Foundry Project.
-2. Navigate to **Guardrails + controls** → review the **Prompt Shields** and **Content Filters** protecting model endpoints.
-3. Navigate to **Tracing** / **Evaluation** to inspect latency, token consumption, groundedness scores, and citation coverage—connecting directly back to **Agent 365 Business Analytics** and **Project Perception** from Part A!
+2. Navigate to **Build → Guardrails** *(classic portal: **Guardrails + controls**)* → review the **Prompt Shields** and **Content Filters** protecting model endpoints.
+3. Navigate to **Build → Traces** *(or **Monitor**)* & **Build → Evaluations** to inspect latency, token consumption, groundedness scores, and citation coverage—connecting directly back to **Agent 365 Business Analytics** and **Project Perception** from Part A!
 
 ---
 

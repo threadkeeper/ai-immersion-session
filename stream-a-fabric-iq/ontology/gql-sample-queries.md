@@ -1,6 +1,6 @@
 # Multi-Hop Fabric Graph (GQL) Queries — Contoso Pharma Ontology
 
-Once `ContosoPharmaSupplyChainOntology` finishes building its underlying Fabric Graph database (typically 5–15 minutes after ontology creation), open the **Graph Query** editor in Microsoft Fabric and run these queries.
+Open the `_graph_` **Graph model** item that Fabric created for `ContosoPharmaSupplyChainOntology` → **Query** mode → **Query builder → Code editor**, then run these queries. Query 1 returns **5 rows** (3 excursion shipments, 4 Tier-1 hospitals).
 
 > **Why this matters for the live demo:** Notice how multi-hop traversals from `HospitalCustomer ← CustomerOrder → Shipment ← ProductionBatch → ManufacturingSite` stay concise, auditable, and deterministic—unlike brittle 6-table SQL joins or ungrounded LLM guesses.
 

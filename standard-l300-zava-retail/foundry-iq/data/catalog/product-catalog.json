@@ -1,0 +1,782 @@
+[
+  {
+    "id": "PAINT001",
+    "ProductId": "PAINT001",
+    "ProductName": "Pure Alabaster Interior Paint, 1 Gallon",
+    "Category": "Paint",
+    "Subcategory": "Interior Paint",
+    "Brand": "Zava Home",
+    "ProductDescription": "Bright neutral warm-white latex paint in an eggshell sheen. Low-VOC, washable, covers up to 400 sq ft per gallon; ideal for living rooms, hallways, and open-plan spaces.",
+    "FormattedPriceWithDollarSign": "$38.99"
+  },
+  {
+    "id": "PAINT002",
+    "ProductId": "PAINT002",
+    "ProductName": "Coastal Mist Blue Interior Paint, 1 Gallon",
+    "Category": "Paint",
+    "Subcategory": "Interior Paint",
+    "Brand": "Zava Home",
+    "ProductDescription": "Soft blue-gray matte interior paint designed to bring calm, airy light to living rooms and bedrooms. One-coat hide, up to 400 sq ft per gallon.",
+    "FormattedPriceWithDollarSign": "$42.99"
+  },
+  {
+    "id": "PAINT003",
+    "ProductId": "PAINT003",
+    "ProductName": "Sage Whisper Interior Paint, 1 Gallon",
+    "Category": "Paint",
+    "Subcategory": "Interior Paint",
+    "Brand": "Zava Home",
+    "ProductDescription": "Muted organic sage green satin paint that complements natural oak furniture and neutral textiles. Popular choice for living rooms and studies; covers 400 sq ft.",
+    "FormattedPriceWithDollarSign": "$42.99"
+  },
+  {
+    "id": "PAINT004",
+    "ProductId": "PAINT004",
+    "ProductName": "Warm Greige Interior Paint, 1 Gallon",
+    "Category": "Paint",
+    "Subcategory": "Interior Paint",
+    "Brand": "Zava Home",
+    "ProductDescription": "Balanced blend of soft gray and warm beige in a washable eggshell finish. Versatile living-room shade pairing smoothly with cool or warm lighting.",
+    "FormattedPriceWithDollarSign": "$40.99"
+  },
+  {
+    "id": "PAINT005",
+    "ProductId": "PAINT005",
+    "ProductName": "Canyon Terracotta Accent Paint, 1 Gallon",
+    "Category": "Paint",
+    "Subcategory": "Accent Paint",
+    "Brand": "Zava Home",
+    "ProductDescription": "Rich earthy terracotta matte paint crafted for living room and dining room feature walls. High-pigment hide covering up to 350 sq ft per gallon.",
+    "FormattedPriceWithDollarSign": "$44.99"
+  },
+  {
+    "id": "PAINT006",
+    "ProductId": "PAINT006",
+    "ProductName": "Nordic Charcoal Interior Paint, 1 Gallon",
+    "Category": "Paint",
+    "Subcategory": "Accent Paint",
+    "Brand": "Zava Home",
+    "ProductDescription": "Deep architectural charcoal satin paint that creates dramatic contrast behind sofas, shelving, or fireplace surrounds. Scuff-resistant; 375 sq ft coverage.",
+    "FormattedPriceWithDollarSign": "$44.99"
+  },
+  {
+    "id": "PAINT007",
+    "ProductId": "PAINT007",
+    "ProductName": "Soft Linen Blush Interior Paint, 1 Gallon",
+    "Category": "Paint",
+    "Subcategory": "Interior Paint",
+    "Brand": "Zava Home",
+    "ProductDescription": "Delicate warm blush-neutral eggshell paint adding subtle warmth to living spaces and guest bedrooms. Low-odor, zero-VOC formula.",
+    "FormattedPriceWithDollarSign": "$41.99"
+  },
+  {
+    "id": "PAINT008",
+    "ProductId": "PAINT008",
+    "ProductName": "Sunlit Oat Cream Interior Paint, 1 Gallon",
+    "Category": "Paint",
+    "Subcategory": "Interior Paint",
+    "Brand": "Zava Home",
+    "ProductDescription": "Creamy oat-toned matte wall paint formulated to brighten north-facing living rooms without yellowing. Covers up to 400 sq ft.",
+    "FormattedPriceWithDollarSign": "$39.99"
+  },
+  {
+    "id": "PAINT009",
+    "ProductId": "PAINT009",
+    "ProductName": "Deep Navy Harbor Accent Paint, 1 Gallon",
+    "Category": "Paint",
+    "Subcategory": "Accent Paint",
+    "Brand": "Zava Home",
+    "ProductDescription": "Classic coastal navy satin accent paint suited for living room media walls and built-in cabinetry. Washable finish; 375 sq ft coverage.",
+    "FormattedPriceWithDollarSign": "$45.99"
+  },
+  {
+    "id": "PAINT010",
+    "ProductId": "PAINT010",
+    "ProductName": "Exterior WeatherShield Satin Paint, 1 Gallon",
+    "Category": "Paint",
+    "Subcategory": "Exterior Paint",
+    "Brand": "Zava Pro",
+    "ProductDescription": "UV- and mildew-resistant exterior acrylic paint engineered for wood siding, fiber cement, and trim. Covers up to 350 sq ft.",
+    "FormattedPriceWithDollarSign": "$54.99"
+  },
+  {
+    "id": "PAINT011",
+    "ProductId": "PAINT011",
+    "ProductName": "Multi-Surface Stain-Blocking Primer, 1 Gallon",
+    "Category": "Paint",
+    "Subcategory": "Primer",
+    "Brand": "Zava Pro",
+    "ProductDescription": "High-adhesion interior/exterior primer and sealer recommended before transitioning from dark wall colors to lighter living-room shades.",
+    "FormattedPriceWithDollarSign": "$29.99"
+  },
+  {
+    "id": "PAINT012",
+    "ProductId": "PAINT012",
+    "ProductName": "Bright Ceiling Flat White Paint, 1 Gallon",
+    "Category": "Paint",
+    "Subcategory": "Ceiling Paint",
+    "Brand": "Zava Home",
+    "ProductDescription": "Ultra-flat splatter-resistant ceiling white that conceals roller marks and drywall seams. Covers up to 400 sq ft.",
+    "FormattedPriceWithDollarSign": "$34.99"
+  },
+  {
+    "id": "SUP001",
+    "ProductId": "SUP001",
+    "ProductName": "Zava Pro HVLP Electric Paint Sprayer",
+    "Category": "Paint Supplies",
+    "Subcategory": "Sprayers",
+    "Brand": "Zava Pro",
+    "ProductDescription": "Lightweight 650W handheld HVLP paint sprayer with 3 brass spray patterns for fast, streak-free interior wall and cabinet coverage.",
+    "FormattedPriceWithDollarSign": "$119.99"
+  },
+  {
+    "id": "SUP002",
+    "ProductId": "SUP002",
+    "ProductName": "EdgeGuard Painter's Masking Tape, 1.88 in x 60 yd (3-Pack)",
+    "Category": "Paint Supplies",
+    "Subcategory": "Masking Tape",
+    "Brand": "Zava Pro",
+    "ProductDescription": "Clean-release blue painter's tape with paint-lock edge adhesive for crisp trim and ceiling lines; removes cleanly for up to 14 days.",
+    "FormattedPriceWithDollarSign": "$18.49"
+  },
+  {
+    "id": "SUP003",
+    "ProductId": "SUP003",
+    "ProductName": "Microfiber 9-Inch Paint Roller Kit (7-Piece)",
+    "Category": "Paint Supplies",
+    "Subcategory": "Rollers",
+    "Brand": "Zava Home",
+    "ProductDescription": "Complete living-room painting kit with ergonomic roller frame, three 3/8-inch shedless microfiber covers, metal tray, liner, and angled brush.",
+    "FormattedPriceWithDollarSign": "$26.99"
+  },
+  {
+    "id": "SUP004",
+    "ProductId": "SUP004",
+    "ProductName": "Angled Sash Trim Paint Brush, 2.5 Inch",
+    "Category": "Paint Supplies",
+    "Subcategory": "Brushes",
+    "Brand": "Zava Pro",
+    "ProductDescription": "Precision tapered synthetic-filament sash brush engineered for smooth cutting-in along baseboards, window casings, and crown molding.",
+    "FormattedPriceWithDollarSign": "$14.99"
+  },
+  {
+    "id": "SUP005",
+    "ProductId": "SUP005",
+    "ProductName": "Heavy-Duty Canvas Drop Cloth, 9 ft x 12 ft",
+    "Category": "Paint Supplies",
+    "Subcategory": "Drop Cloths",
+    "Brand": "Zava Pro",
+    "ProductDescription": "Reusable 10-oz absorbent cotton canvas drop cloth to protect hardwood floors and living-room furniture from paint drips.",
+    "FormattedPriceWithDollarSign": "$24.99"
+  },
+  {
+    "id": "SUP006",
+    "ProductId": "SUP006",
+    "ProductName": "Telescoping Fiberglass Extension Pole, 4 to 8 ft",
+    "Category": "Paint Supplies",
+    "Subcategory": "Extension Poles",
+    "Brand": "Zava Pro",
+    "ProductDescription": "Twist-lock universal threaded extension pole for effortless high-wall and ceiling rolling without moving a ladder.",
+    "FormattedPriceWithDollarSign": "$32.99"
+  },
+  {
+    "id": "SUP007",
+    "ProductId": "SUP007",
+    "ProductName": "Lightweight Wall Spackle & Putty Knife Repair Kit",
+    "Category": "Paint Supplies",
+    "Subcategory": "Surface Prep",
+    "Brand": "Zava Home",
+    "ProductDescription": "Fast-drying shrink-free nail-hole spackle with flexible steel putty knife and dual-grit sanding sponge for pre-paint prep.",
+    "FormattedPriceWithDollarSign": "$12.99"
+  },
+  {
+    "id": "SUP008",
+    "ProductId": "SUP008",
+    "ProductName": "Paint Can Pour Spout & Stirring Paddle Set",
+    "Category": "Paint Supplies",
+    "Subcategory": "Accessories",
+    "Brand": "Zava Home",
+    "ProductDescription": "Reusable snap-on gallon pour spout with drip-free lip and hardwood mixing paddles for mess-free room painting.",
+    "FormattedPriceWithDollarSign": "$8.99"
+  },
+  {
+    "id": "TOOL001",
+    "ProductId": "TOOL001",
+    "ProductName": "Zava ProDrill 20V Brushless Drill/Driver Kit",
+    "Category": "Tools",
+    "Subcategory": "Cordless Power Tools",
+    "Brand": "Zava Pro",
+    "ProductDescription": "High-torque 20V brushless drill with two 4.0Ah lithium batteries, rapid charger, LED work light, and hard carry case.",
+    "FormattedPriceWithDollarSign": "$189.99"
+  },
+  {
+    "id": "TOOL002",
+    "ProductId": "TOOL002",
+    "ProductName": "Zava Compact 20V Impact Driver",
+    "Category": "Tools",
+    "Subcategory": "Cordless Power Tools",
+    "Brand": "Zava Pro",
+    "ProductDescription": "Compact 1,700 in-lb brushless impact driver with 3-speed selector for deck screws, framing, and heavy cabinetry.",
+    "FormattedPriceWithDollarSign": "$149.99"
+  },
+  {
+    "id": "TOOL003",
+    "ProductId": "TOOL003",
+    "ProductName": "Laser Distance Measurer, 165 ft Range",
+    "Category": "Tools",
+    "Subcategory": "Measuring Tools",
+    "Brand": "Zava Pro",
+    "ProductDescription": "Pocket-sized digital laser tape measure that calculates wall square footage and room area instantly to estimate paint gallons.",
+    "FormattedPriceWithDollarSign": "$49.99"
+  },
+  {
+    "id": "TOOL004",
+    "ProductId": "TOOL004",
+    "ProductName": "Self-Leveling Cross-Line Laser Level",
+    "Category": "Tools",
+    "Subcategory": "Measuring Tools",
+    "Brand": "Zava Pro",
+    "ProductDescription": "Green-beam 360-degree self-leveling laser ideal for hanging gallery walls, wainscoting, shelving, and kitchen tile.",
+    "FormattedPriceWithDollarSign": "$89.99"
+  },
+  {
+    "id": "TOOL005",
+    "ProductId": "TOOL005",
+    "ProductName": "Random Orbital Sander, 5-Inch Variable Speed",
+    "Category": "Tools",
+    "Subcategory": "Sanders",
+    "Brand": "Zava Pro",
+    "ProductDescription": "Low-vibration 3.0-amp orbital sander with micro-filter dust canister for smoothing trim, furniture, and cabinets prior to priming.",
+    "FormattedPriceWithDollarSign": "$69.99"
+  },
+  {
+    "id": "TOOL006",
+    "ProductId": "TOOL006",
+    "ProductName": "6-Foot Fiberglass Step Ladder, Type IA 300 lb",
+    "Category": "Tools",
+    "Subcategory": "Ladders",
+    "Brand": "Zava Pro",
+    "ProductDescription": "Non-conductive fiberglass A-frame ladder with integrated paint-can holster top for safe indoor painting and lighting installs.",
+    "FormattedPriceWithDollarSign": "$109.99"
+  },
+  {
+    "id": "TOOL007",
+    "ProductId": "TOOL007",
+    "ProductName": "Household Mechanics & DIY Tool Set (108-Piece)",
+    "Category": "Tools",
+    "Subcategory": "Hand Tools",
+    "Brand": "Zava Home",
+    "ProductDescription": "All-purpose ratchet, screwdriver, hex key, utility knife, and tape-measure kit housed in a blow-molded organizer case.",
+    "FormattedPriceWithDollarSign": "$74.99"
+  },
+  {
+    "id": "LGT001",
+    "ProductId": "LGT001",
+    "ProductName": "Zava SmartGlow Wi-Fi Dimmer Switch (4-Pack)",
+    "Category": "Lighting",
+    "Subcategory": "Smart Dimmers",
+    "Brand": "Zava Smart",
+    "ProductDescription": "App- and voice-controlled Wi-Fi wall dimmer switches with tunable scene presets for living-room ambiance.",
+    "FormattedPriceWithDollarSign": "$79.99"
+  },
+  {
+    "id": "LGT002",
+    "ProductId": "LGT002",
+    "ProductName": "Brushed Brass 5-Light Mid-Century Chandelier",
+    "Category": "Lighting",
+    "Subcategory": "Ceiling Fixtures",
+    "Brand": "Zava Home",
+    "ProductDescription": "Warm brushed brass linear chandelier with frosted globe shades designed as a living or dining room focal piece.",
+    "FormattedPriceWithDollarSign": "$229.99"
+  },
+  {
+    "id": "LGT003",
+    "ProductId": "LGT003",
+    "ProductName": "Ultra-Thin 6-Inch Recessed LED Downlights (6-Pack)",
+    "Category": "Lighting",
+    "Subcategory": "Recessed Lighting",
+    "Brand": "Zava Pro",
+    "ProductDescription": "Selectable 2700K–5000K color-temperature canless LED wafer lights; dimmable and damp-rated.",
+    "FormattedPriceWithDollarSign": "$84.99"
+  },
+  {
+    "id": "LGT004",
+    "ProductId": "LGT004",
+    "ProductName": "Matte Black Arc Floor Lamp with Linen Shade",
+    "Category": "Lighting",
+    "Subcategory": "Floor Lamps",
+    "Brand": "Zava Home",
+    "ProductDescription": "68-inch arched standing lamp with weighted marble base and foot switch for cozy reading corners.",
+    "FormattedPriceWithDollarSign": "$139.99"
+  },
+  {
+    "id": "LGT005",
+    "ProductId": "LGT005",
+    "ProductName": "Under-Cabinet Warm White LED Light Bar Kit",
+    "Category": "Lighting",
+    "Subcategory": "Task Lighting",
+    "Brand": "Zava Home",
+    "ProductDescription": "Linkable 3-bar plug-in or hardwire LED kitchen counter lights with touch dimmer and mounting clips.",
+    "FormattedPriceWithDollarSign": "$54.99"
+  },
+  {
+    "id": "LGT006",
+    "ProductId": "LGT006",
+    "ProductName": "Smart Color-Changing A19 LED Bulbs (4-Pack)",
+    "Category": "Lighting",
+    "Subcategory": "Smart Bulbs",
+    "Brand": "Zava Smart",
+    "ProductDescription": "800-lumen Matter-compatible RGBW bulbs offering warm white to daylight presets for matching wall paint tones.",
+    "FormattedPriceWithDollarSign": "$39.99"
+  },
+  {
+    "id": "KIT001",
+    "ProductId": "KIT001",
+    "ProductName": "Pull-Down Matte Black Kitchen Faucet",
+    "Category": "Kitchenware",
+    "Subcategory": "Faucets",
+    "Brand": "Zava Home",
+    "ProductDescription": "High-arc single-handle kitchen faucet with magnetic docking spray head and spot-resistant matte black finish.",
+    "FormattedPriceWithDollarSign": "$179.99"
+  },
+  {
+    "id": "KIT002",
+    "ProductId": "KIT002",
+    "ProductName": "Brushed Gold Cabinet Pulls, 5-Inch (10-Pack)",
+    "Category": "Kitchenware",
+    "Subcategory": "Cabinet Hardware",
+    "Brand": "Zava Home",
+    "ProductDescription": "Solid zinc-alloy bar pulls with included mounting screws for quick weekend kitchen cabinet makeovers.",
+    "FormattedPriceWithDollarSign": "$34.99"
+  },
+  {
+    "id": "KIT003",
+    "ProductId": "KIT003",
+    "ProductName": "Acacia Wood Expandable Drawer Organizer",
+    "Category": "Kitchenware",
+    "Subcategory": "Storage",
+    "Brand": "Zava Home",
+    "ProductDescription": "Adjustable 7-to-9 compartment solid acacia utensil tray fitting standard 13-to-22 inch kitchen drawers.",
+    "FormattedPriceWithDollarSign": "$29.99"
+  },
+  {
+    "id": "KIT004",
+    "ProductId": "KIT004",
+    "ProductName": "Stainless Steel Undermount Single-Bowl Sink, 32-Inch",
+    "Category": "Kitchenware",
+    "Subcategory": "Sinks",
+    "Brand": "Zava Pro",
+    "ProductDescription": "16-gauge sound-deadened stainless steel kitchen basin with bottom protective grid and drain strainer.",
+    "FormattedPriceWithDollarSign": "$289.99"
+  },
+  {
+    "id": "KIT005",
+    "ProductId": "KIT005",
+    "ProductName": "Ceramic Subway Backsplash Tile, 3x6 in (12 sq ft Box)",
+    "Category": "Kitchenware",
+    "Subcategory": "Backsplash",
+    "Brand": "Zava Home",
+    "ProductDescription": "Classic glossy beveled white ceramic tiles for bright, easy-to-wipe kitchen backsplashes.",
+    "FormattedPriceWithDollarSign": "$36.99"
+  },
+  {
+    "id": "KIT006",
+    "ProductId": "KIT006",
+    "ProductName": "Soft-Close Concealed Cabinet Hinges (20-Pack)",
+    "Category": "Kitchenware",
+    "Subcategory": "Cabinet Hardware",
+    "Brand": "Zava Pro",
+    "ProductDescription": "105-degree European overlay hinges with hydraulic soft-close dampers for quiet kitchen doors.",
+    "FormattedPriceWithDollarSign": "$42.99"
+  },
+  {
+    "id": "KIT007",
+    "ProductId": "KIT007",
+    "ProductName": "Butcher Block Hevea Countertop, 6 ft x 25 in",
+    "Category": "Kitchenware",
+    "Subcategory": "Countertops",
+    "Brand": "Zava Pro",
+    "ProductDescription": "Unfinished solid hardwood butcher-block slab ready for mineral oil or polyurethane sealing.",
+    "FormattedPriceWithDollarSign": "$219.99"
+  },
+  {
+    "id": "DEC001",
+    "ProductId": "DEC001",
+    "ProductName": "Natural Oak Floating Wall Shelves, 36-Inch (Set of 2)",
+    "Category": "Home Decor",
+    "Subcategory": "Shelving",
+    "Brand": "Zava Home",
+    "ProductDescription": "Hidden-bracket solid oak display shelves supporting up to 35 lb each; ideal over sofas or accent walls.",
+    "FormattedPriceWithDollarSign": "$64.99"
+  },
+  {
+    "id": "DEC002",
+    "ProductId": "DEC002",
+    "ProductName": "Arched Brushed Gold Wall Mirror, 24x36 Inch",
+    "Category": "Home Decor",
+    "Subcategory": "Mirrors",
+    "Brand": "Zava Home",
+    "ProductDescription": "Sleek aluminum-frame arched mirror that reflects natural daylight and visually enlarges living rooms.",
+    "FormattedPriceWithDollarSign": "$129.99"
+  },
+  {
+    "id": "DEC003",
+    "ProductId": "DEC003",
+    "ProductName": "Handwoven Jute & Cotton Area Rug, 8x10 ft",
+    "Category": "Home Decor",
+    "Subcategory": "Rugs",
+    "Brand": "Zava Home",
+    "ProductDescription": "Textured natural-fiber living room rug in soft ivory and sand tones that pairs with sage, greige, and blue walls.",
+    "FormattedPriceWithDollarSign": "$249.99"
+  },
+  {
+    "id": "DEC004",
+    "ProductId": "DEC004",
+    "ProductName": "Blackout Linen-Blend Curtain Panels, 84-Inch (Pair)",
+    "Category": "Home Decor",
+    "Subcategory": "Window Treatments",
+    "Brand": "Zava Home",
+    "ProductDescription": "Thermal-insulated warm ivory drapery panels with rod-pocket and back-tab hanging options.",
+    "FormattedPriceWithDollarSign": "$58.99"
+  },
+  {
+    "id": "DEC005",
+    "ProductId": "DEC005",
+    "ProductName": "Gallery Wall Wood Picture Frame Set (7-Piece)",
+    "Category": "Home Decor",
+    "Subcategory": "Wall Art",
+    "Brand": "Zava Home",
+    "ProductDescription": "Assorted solid walnut frames with bevel-cut white mats and hanging template for curated living room walls.",
+    "FormattedPriceWithDollarSign": "$59.99"
+  },
+  {
+    "id": "DEC006",
+    "ProductId": "DEC006",
+    "ProductName": "Woven Seagrass Storage Baskets (Set of 3)",
+    "Category": "Home Decor",
+    "Subcategory": "Baskets",
+    "Brand": "Zava Home",
+    "ProductDescription": "Nested lidded seagrass baskets for storing throw blankets, magazines, and living-room essentials.",
+    "FormattedPriceWithDollarSign": "$48.99"
+  },
+  {
+    "id": "FLR001",
+    "ProductId": "FLR001",
+    "ProductName": "Natural White Oak Click-Lock Vinyl Plank (24 sq ft Box)",
+    "Category": "Flooring",
+    "Subcategory": "Luxury Vinyl",
+    "Brand": "Zava Pro",
+    "ProductDescription": "100% waterproof 6.5mm rigid-core luxury vinyl planks with attached acoustic pad and realistic oak grain.",
+    "FormattedPriceWithDollarSign": "$64.99"
+  },
+  {
+    "id": "FLR002",
+    "ProductId": "FLR002",
+    "ProductName": "Warm Honey Hickory Engineered Hardwood (20 sq ft Box)",
+    "Category": "Flooring",
+    "Subcategory": "Hardwood",
+    "Brand": "Zava Pro",
+    "ProductDescription": "Wire-brushed engineered hickory planks with scratch-resistant aluminum-oxide matte finish.",
+    "FormattedPriceWithDollarSign": "$98.99"
+  },
+  {
+    "id": "FLR003",
+    "ProductId": "FLR003",
+    "ProductName": "Acoustic Foam Flooring Underlayment Roll (200 sq ft)",
+    "Category": "Flooring",
+    "Subcategory": "Underlayment",
+    "Brand": "Zava Pro",
+    "ProductDescription": "Moisture-barrier sound-reducing underlayment suitable for laminate and engineered wood floors.",
+    "FormattedPriceWithDollarSign": "$44.99"
+  },
+  {
+    "id": "FLR004",
+    "ProductId": "FLR004",
+    "ProductName": "Primed Pine Baseboard Molding, 5.25 in x 8 ft (6-Pack)",
+    "Category": "Flooring",
+    "Subcategory": "Trim & Molding",
+    "Brand": "Zava Home",
+    "ProductDescription": "Factory-primed architectural baseboard trim ready for semi-gloss white paint to frame newly painted walls.",
+    "FormattedPriceWithDollarSign": "$72.99"
+  },
+  {
+    "id": "BTH001",
+    "ProductId": "BTH001",
+    "ProductName": "36-Inch Coastal Oak Bathroom Vanity with Quartz Top",
+    "Category": "Bathroom",
+    "Subcategory": "Vanities",
+    "Brand": "Zava Home",
+    "ProductDescription": "Freestanding oak vanity featuring soft-close drawers, white engineered quartz counter, and ceramic undermount sink.",
+    "FormattedPriceWithDollarSign": "$649.99"
+  },
+  {
+    "id": "BTH002",
+    "ProductId": "BTH002",
+    "ProductName": "Rainfall Shower Head & Handheld Combo, Brushed Nickel",
+    "Category": "Bathroom",
+    "Subcategory": "Shower Fixtures",
+    "Brand": "Zava Home",
+    "ProductDescription": "8-inch high-pressure stainless rainfall shower with 6-setting magnetic handheld wand and 60-inch hose.",
+    "FormattedPriceWithDollarSign": "$94.99"
+  },
+  {
+    "id": "BTH003",
+    "ProductId": "BTH003",
+    "ProductName": "Anti-Fog Backlit LED Vanity Mirror, 32x24 Inch",
+    "Category": "Bathroom",
+    "Subcategory": "Mirrors",
+    "Brand": "Zava Smart",
+    "ProductDescription": "Touch-dimmable LED bathroom mirror with built-in defogger and 3000K–6000K color memory.",
+    "FormattedPriceWithDollarSign": "$169.99"
+  },
+  {
+    "id": "BTH004",
+    "ProductId": "BTH004",
+    "ProductName": "Matte Black 4-Piece Bath Hardware Kit",
+    "Category": "Bathroom",
+    "Subcategory": "Accessories",
+    "Brand": "Zava Home",
+    "ProductDescription": "Coordinated 24-inch towel bar, hand-towel ring, robe hook, and pivoting toilet paper holder.",
+    "FormattedPriceWithDollarSign": "$46.99"
+  },
+  {
+    "id": "OUT001",
+    "ProductId": "OUT001",
+    "ProductName": "Zava Solar Pathway LED Lights (8-Pack)",
+    "Category": "Outdoor Living",
+    "Subcategory": "Outdoor Lighting",
+    "Brand": "Zava Home",
+    "ProductDescription": "Weatherproof IP65 stainless steel dusk-to-dawn solar garden lights providing 10 hours of warm white glow.",
+    "FormattedPriceWithDollarSign": "$59.99"
+  },
+  {
+    "id": "OUT002",
+    "ProductId": "OUT002",
+    "ProductName": "All-Weather Wicker 4-Piece Patio Conversation Set",
+    "Category": "Outdoor Living",
+    "Subcategory": "Patio Furniture",
+    "Brand": "Zava Home",
+    "ProductDescription": "UV-resistant resin wicker loveseat, two armchairs, tempered-glass coffee table, and quick-dry cushions.",
+    "FormattedPriceWithDollarSign": "$549.99"
+  },
+  {
+    "id": "OUT003",
+    "ProductId": "OUT003",
+    "ProductName": "Cedar Raised Garden Bed Kit, 4 ft x 8 ft",
+    "Category": "Outdoor Living",
+    "Subcategory": "Gardening",
+    "Brand": "Zava Home",
+    "ProductDescription": "Tool-free dovetail western red cedar planter box for backyard herbs and seasonal vegetables.",
+    "FormattedPriceWithDollarSign": "$129.99"
+  },
+  {
+    "id": "OUT004",
+    "ProductId": "OUT004",
+    "ProductName": "4-Burner Stainless Steel Propane Grill with Side Burner",
+    "Category": "Outdoor Living",
+    "Subcategory": "Grills",
+    "Brand": "Zava Pro",
+    "ProductDescription": "48,000 BTU cast-iron grate outdoor grill with electronic ignition and warming rack.",
+    "FormattedPriceWithDollarSign": "$399.99"
+  },
+  {
+    "id": "OUT005",
+    "ProductId": "OUT005",
+    "ProductName": "9-Foot Tilt Market Patio Umbrella with LED Ribs",
+    "Category": "Outdoor Living",
+    "Subcategory": "Shade",
+    "Brand": "Zava Home",
+    "ProductDescription": "Fade-resistant polyester canopy with crank lift, push-button tilt, and solar-powered evening rib lights.",
+    "FormattedPriceWithDollarSign": "$109.99"
+  },
+  {
+    "id": "SMT001",
+    "ProductId": "SMT001",
+    "ProductName": "Zava SmartSense Wi-Fi Learning Thermostat",
+    "Category": "Smart Home",
+    "Subcategory": "Climate Control",
+    "Brand": "Zava Smart",
+    "ProductDescription": "Energy Star certified smart thermostat with room temperature sensor and schedule optimization.",
+    "FormattedPriceWithDollarSign": "$149.99"
+  },
+  {
+    "id": "SMT002",
+    "ProductId": "SMT002",
+    "ProductName": "Keypad Wi-Fi Smart Deadbolt Lock, Satin Nickel",
+    "Category": "Smart Home",
+    "Subcategory": "Security",
+    "Brand": "Zava Smart",
+    "ProductDescription": "Keyless backlit touchscreen deadbolt with temporary guest codes, auto-lock, and app activity log.",
+    "FormattedPriceWithDollarSign": "$169.99"
+  },
+  {
+    "id": "SMT003",
+    "ProductId": "SMT003",
+    "ProductName": "2K HDR Wired Video Doorbell with Chime",
+    "Category": "Smart Home",
+    "Subcategory": "Security",
+    "Brand": "Zava Smart",
+    "ProductDescription": "Wide-angle head-to-toe package detection doorbell with night vision and two-way talk.",
+    "FormattedPriceWithDollarSign": "$119.99"
+  },
+  {
+    "id": "SMT004",
+    "ProductId": "SMT004",
+    "ProductName": "Smart Indoor Plug Mini (4-Pack)",
+    "Category": "Smart Home",
+    "Subcategory": "Smart Plugs",
+    "Brand": "Zava Smart",
+    "ProductDescription": "Compact Matter-enabled smart outlets with energy monitoring and voice schedules for lamps and holiday lights.",
+    "FormattedPriceWithDollarSign": "$34.99"
+  },
+  {
+    "id": "SMT005",
+    "ProductId": "SMT005",
+    "ProductName": "Wi-Fi Water Leak & Freeze Detector (3-Pack)",
+    "Category": "Smart Home",
+    "Subcategory": "Sensors",
+    "Brand": "Zava Smart",
+    "ProductDescription": "Instant mobile-alert moisture sensors for placement beneath sinks, water heaters, and laundry appliances.",
+    "FormattedPriceWithDollarSign": "$64.99"
+  },
+  {
+    "id": "FRN001",
+    "ProductId": "FRN001",
+    "ProductName": "Mid-Century Walnut Media Console, 65-Inch",
+    "Category": "Furniture",
+    "Subcategory": "Living Room",
+    "Brand": "Zava Home",
+    "ProductDescription": "Slatted sliding-door TV stand with cord management ports fitting screens up to 75 inches.",
+    "FormattedPriceWithDollarSign": "$379.99"
+  },
+  {
+    "id": "FRN002",
+    "ProductId": "FRN002",
+    "ProductName": "Tufted Boucle Accent Armchair, Cream",
+    "Category": "Furniture",
+    "Subcategory": "Living Room",
+    "Brand": "Zava Home",
+    "ProductDescription": "Solid rubberwood-frame lounge chair upholstered in stain-resistant cream boucle fabric.",
+    "FormattedPriceWithDollarSign": "$289.99"
+  },
+  {
+    "id": "FRN003",
+    "ProductId": "FRN003",
+    "ProductName": "Round Oak & Matte Black Nesting Coffee Tables (Set of 2)",
+    "Category": "Furniture",
+    "Subcategory": "Living Room",
+    "Brand": "Zava Home",
+    "ProductDescription": "Space-saving layered oak-veneer coffee tables with powder-coated steel bases.",
+    "FormattedPriceWithDollarSign": "$219.99"
+  },
+  {
+    "id": "FRN004",
+    "ProductId": "FRN004",
+    "ProductName": "5-Tier Industrial Wood & Steel Bookshelf",
+    "Category": "Furniture",
+    "Subcategory": "Storage",
+    "Brand": "Zava Home",
+    "ProductDescription": "Open-back walnut and matte-black steel display bookcase with anti-tip wall anchors.",
+    "FormattedPriceWithDollarSign": "$159.99"
+  },
+  {
+    "id": "PROD000170",
+    "ProductId": "PROD000170",
+    "ProductName": "Premium Interior Latex Paint, Whispering Blush, Eggshell, 5 gal",
+    "Category": "Paint",
+    "Subcategory": "Interior Paint",
+    "Brand": "Zava Retail",
+    "ProductDescription": "Soft light pink whispering blush interior latex wall paint in a washable eggshell finish (5-gallon pail, SKU-5100170). Ideal for living rooms and bedrooms seeking a gentle pink aesthetic. Tracked in Zava warehouse inventory.",
+    "FormattedPriceWithDollarSign": "$169.99"
+  },
+  {
+    "id": "PROD000587",
+    "ProductId": "PROD000587",
+    "ProductName": "Premium Interior Latex Paint, Whispering Blush, Eggshell, 1 gal",
+    "Category": "Paint",
+    "Subcategory": "Interior Paint",
+    "Brand": "Zava Retail",
+    "ProductDescription": "Delicate light pink whispering blush interior latex paint in a low-odor eggshell finish (1-gallon can, SKU-9900587). Great single-room fit for a soft pink or blush aesthetic. Tracked in Zava warehouse inventory.",
+    "FormattedPriceWithDollarSign": "$41.99"
+  },
+  {
+    "id": "PROD000536",
+    "ProductId": "PROD000536",
+    "ProductName": "Premium Interior Latex Paint, Dusty Rose, Flat, 1 gal",
+    "Category": "Paint",
+    "Subcategory": "Interior Paint",
+    "Brand": "Zava Retail",
+    "ProductDescription": "Muted light pink dusty rose flat interior latex paint (1-gallon can, SKU-1600536). Soft warm rose tone for bedrooms and living rooms. Tracked in Zava warehouse inventory.",
+    "FormattedPriceWithDollarSign": "$42.99"
+  },
+  {
+    "id": "PROD000396",
+    "ProductId": "PROD000396",
+    "ProductName": "Premium Interior Latex Paint, Dusty Rose, Gloss, 5 gal",
+    "Category": "Paint",
+    "Subcategory": "Interior Paint",
+    "Brand": "Zava Retail",
+    "ProductDescription": "Muted pink dusty rose gloss interior latex paint (5-gallon pail, SKU-2500396). Durable wipeable rose-pink finish for accent trim and large spaces. Tracked in Zava warehouse inventory.",
+    "FormattedPriceWithDollarSign": "$164.99"
+  },
+  {
+    "id": "PROD000583",
+    "ProductId": "PROD000583",
+    "ProductName": "Premium Interior Latex Paint, Sunset Coral, Satin, 1 qt",
+    "Category": "Paint",
+    "Subcategory": "Interior Paint",
+    "Brand": "Zava Retail",
+    "ProductDescription": "Warm coral-pink satin interior latex paint (1-quart sample/accent can, SKU-9700583). Vibrant sunset coral tone for feature accents. Tracked in Zava warehouse inventory.",
+    "FormattedPriceWithDollarSign": "$22.99"
+  },
+  {
+    "id": "PROD000168",
+    "ProductId": "PROD000168",
+    "ProductName": "Premium Interior Latex Paint, Lilac Mist, Satin, 5 gal",
+    "Category": "Paint",
+    "Subcategory": "Interior Paint",
+    "Brand": "Zava Retail",
+    "ProductDescription": "Airy pastel lilac-pink satin interior latex paint (5-gallon pail, SKU-7000168). Soft romantic blush-lavender undertone for bedrooms and living spaces. Tracked in Zava warehouse inventory.",
+    "FormattedPriceWithDollarSign": "$159.99"
+  },
+  {
+    "id": "PROD000156",
+    "ProductId": "PROD000156",
+    "ProductName": "Premium Interior Latex Paint, Ocean Mist, Matte, 1 qt",
+    "Category": "Paint",
+    "Subcategory": "Interior Paint",
+    "Brand": "Zava Retail",
+    "ProductDescription": "Calm coastal blue ocean mist matte interior latex paint (1-quart can, SKU-7700156). Light serene blue shade ideal for bedrooms and living rooms. Tracked in Zava warehouse inventory.",
+    "FormattedPriceWithDollarSign": "$24.99"
+  },
+  {
+    "id": "PROD000636",
+    "ProductId": "PROD000636",
+    "ProductName": "Multi-Surface Spray Paint, Whispering Blue, Matte, 12 oz",
+    "Category": "Paint",
+    "Subcategory": "Spray Paint",
+    "Brand": "Zava Retail",
+    "ProductDescription": "Soft light blue matte multi-surface spray paint (12 oz aerosol, SKU-9400636). Smooth light blue coverage for wood, metal, and DIY furniture projects. Tracked in Zava warehouse inventory.",
+    "FormattedPriceWithDollarSign": "$11.99"
+  },
+  {
+    "id": "PROD000304",
+    "ProductId": "PROD000304",
+    "ProductName": "Multi-Surface Spray Paint, Sky Blue, Matte, 12 oz",
+    "Category": "Paint",
+    "Subcategory": "Spray Paint",
+    "Brand": "Zava Retail",
+    "ProductDescription": "Bright airy sky blue matte multi-surface spray paint (12 oz aerosol, SKU-1400304). Fast-drying blue finish for home decor and craft projects. Tracked in Zava warehouse inventory.",
+    "FormattedPriceWithDollarSign": "$11.99"
+  },
+  {
+    "id": "PROD000419",
+    "ProductId": "PROD000419",
+    "ProductName": "Exterior Weather-Resistant Paint, Navy Blue, Gloss, 1 qt",
+    "Category": "Paint",
+    "Subcategory": "Exterior Paint",
+    "Brand": "Zava Retail",
+    "ProductDescription": "Classic deep navy blue gloss exterior weather-resistant paint (1-quart can, SKU-5200419). Durable UV-resistant blue finish for doors and exterior trim. Tracked in Zava warehouse inventory.",
+    "FormattedPriceWithDollarSign": "$26.99"
+  }
+]

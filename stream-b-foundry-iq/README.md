@@ -52,4 +52,15 @@ flowchart TB
 - **[`src/02_create_foundry_iq_kb.py`](./src/02_create_foundry_iq_kb.py)** — Registers a Foundry IQ Knowledge Source + Knowledge Base using Azure AI Search Agentic Retrieval API (with clean graceful fallback if preview API version varies by region)
 - **[`src/03_run_multi_agent_demo.py`](./src/03_run_multi_agent_demo.py)** — Runs the full **Supervisor + 3 Specialist Agents** workflow answering executive pharma crisis questions with strict SOP citations
 - **[`src/04_evaluate_and_guardrails.py`](./src/04_evaluate_and_guardrails.py)** — Runs a groundedness, citation-accuracy, and prompt-injection safety evaluation suite
+- **[`src/05_create_foundry_agents.py`](./src/05_create_foundry_agents.py)** — Creates the **`Pharma-*` Foundry agents** (`Pharma-Supervisor-Agent`, `Pharma-Routing-Classifier-Agent`, `Pharma-Cold-Chain-Agent`, `Pharma-GMP-Regulatory-Agent`, `Pharma-Supply-Allocation-Agent`) with `contoso-pharma-kb` and the Fabric Data Agent as tools
+- **[`src/06_run_agent_workflow.py`](./src/06_run_agent_workflow.py)** — Runs the deterministic CLI supervisor routing workflow ([`agents/contoso-pharma-routing-workflow.yaml`](./agents/contoso-pharma-routing-workflow.yaml)) using `Pharma-Routing-Classifier-Agent` when A2A handoffs are enabled
+- **[`src/07_enable_pharma_supervisor_handoffs.py`](./src/07_enable_pharma_supervisor_handoffs.py)** — Enables incoming A2A on `Pharma-Cold-Chain-Agent`, `Pharma-GMP-Regulatory-Agent`, and `Pharma-Supply-Allocation-Agent`, creates `pharma-*-a2a` (`UserEntraToken`) connections, and upgrades **`Pharma-Supervisor-Agent`** for single-agent and 2-hop double-barrel Playground delegation
+- **[Contoso Pharma Live Demo Walkthrough Guide](../presentations/Microsoft-IQ-Live-Demo-Walkthrough-Guide.pdf)** - Public demo guide; private presenter runbooks kept locally.
+- **[`../infra/scripts/05-enable-foundry-tracing.ps1`](../infra/scripts/05-enable-foundry-tracing.ps1)** — Creates Application Insights and connects it to the Foundry project with project managed identity (no keys)
 - **[`notebooks/foundry_iq_interactive_lab.ipynb`](./notebooks/foundry_iq_interactive_lab.ipynb)** — Interactive VS Code notebook combining Exercises 01–04 step-by-step
+
+## Focused Handoff Tests
+
+```powershell
+python -m unittest discover -s .\stream-b-foundry-iq\src -p test_pharma_supervisor_handoffs.py
+```

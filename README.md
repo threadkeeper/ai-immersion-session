@@ -59,7 +59,7 @@ This repository includes **two complete, zero-customer-name, 100% synthetic demo
 |---|---|---|
 | **Ex 1** | [Workspace & Lakehouse](./stream-a-fabric-iq/labs/01-workspace-and-lakehouse.md) | Provision your Fabric workspace, create a schema-enabled Lakehouse, and generate the Contoso Pharma operational dataset |
 | **Ex 2** | [Eventhouse & Real-Time Telemetry](./stream-a-fabric-iq/labs/02-eventhouse-and-realtime.md) | Create an Eventhouse KQL database and stream cold-chain temperature & batch yield telemetry |
-| **Ex 3** | [Fabric IQ Ontology & Graph](./stream-a-fabric-iq/labs/03-ontology-and-graph.md) | Deploy the 7-entity, 8-relationship Contoso Pharma Ontology via REST API notebook and run multi-hop GQL queries |
+| **Ex 3** | [Fabric IQ Ontology & Graph](./stream-a-fabric-iq/labs/03-ontology-and-graph.md) | Deploy the 7-entity, 7-relationship Contoso Pharma Ontology via REST API notebook and run multi-hop GQL queries |
 | **Ex 4** | [Fabric Data Agent](./stream-a-fabric-iq/labs/04-fabric-data-agent.md) | Ground a Fabric Data Agent on your Ontology with curated AI Instructions and validate natural-language reasoning |
 | **Ex 5** | [Operations Agent](./stream-a-fabric-iq/labs/05-operations-agent.md) | Configure a real-time Operations Agent to detect cold-chain excursions and alert Microsoft Teams |
 
@@ -89,6 +89,15 @@ This repository includes **two complete, zero-customer-name, 100% synthetic demo
 - **[Presentations & Live Demo Walkthrough PDFs](./presentations/README.md)** — Reproducible interactive PowerPoint deck generator (`build_deck.py`) + public screen-by-screen walkthrough & infographic PDF ([`Microsoft-IQ-Live-Demo-Walkthrough-Guide.pdf`](./presentations/Microsoft-IQ-Live-Demo-Walkthrough-Guide.pdf))
 - **[Infrastructure & Provisioning Scripts](./infra/README.md)** — Bicep templates + PowerShell scripts to provision 10 attendee accounts, shared Azure AI Foundry / AI Search / Storage resources, Fabric workspaces, and post-event cleanup
 - **[Facilitator Checklist (`ToDo.md`)](./ToDo.md)** — Pre-flight checklist to prepare your workshop environment and room logistics
+
+---
+
+## Public Repository Hygiene
+
+- **Public examples:** blank configuration templates and synthetic demonstration data only.
+- **Local-only:** populated environment files, attendee credentials, customer decks, internal runbooks and their dedicated builders, uploaded workbooks, and local media.
+- **Before publishing:** clear notebook outputs and execution counts; remove live tenant/resource identifiers, endpoints, personal paths, and customer material from source files, notebook metadata, and generated documents.
+- **Private files:** retained locally through ignore rules, not deleted; previously committed content remains in Git history.
 
 ---
 

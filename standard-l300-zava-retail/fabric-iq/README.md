@@ -1,38 +1,32 @@
 # Standard L300 Fabric IQ Lab — Zava Retail
 
-- **Scenario:** **Zava Retail** (hundreds of physical stores + e-commerce platform) unifying siloed batch + real-time data into a governed **Fabric IQ** intelligence layer [1].
+- **Step-by-Step PDF Guide:** **[`Microsoft-IQ-Zava-L300-Live-Demo-Walkthrough-Guide.pdf`](../../presentations/Microsoft-IQ-Zava-L300-Live-Demo-Walkthrough-Guide.pdf)** *(Pages 3–8)*.
+- **Scenario:** **Zava Retail** (physical stores + e-commerce platform) unifying batch + real-time data into a governed **Fabric IQ** intelligence layer [1].
 - **Executive Hook (CEO April):** *"Don't tell me about yesterday's stock outs — tell me before they happen."*
-- **Self-Contained:** Reproduces all **15 entities** and **5 exercises** of Microsoft's official L300 Fabric IQ TechLab directly on your own Fabric tenant — **no Skillable VM or external `.whl` file required**.
+- **Exact Official Data & Accelerator Included:** Ships the MIT-licensed **`retail_ontology_package.iq`** (**50,977 rows**: 20,983 batch rows across 15 tables + 29,994 real-time Eventhouse rows across 3 KQL tables + 24 relationships) and **`fabriciq_ontology_accelerator-0.1.0-py3-none-any.whl`** — zero Skillable VM needed!
 
 ---
 
-## 5-Exercise L300 Flow
+## 5-Exercise Official L300 Flow
 
-| Exercise | Artifact | What You Demonstrate |
+| Exercise | Exact Files in Repo | What You Build & Verify |
 |---|---|---|
-| **Ex 01 · Workspace** | Fabric Portal | Create a Fabric workspace (e.g. `ws-zava-retail-fabric-iq`) attached to your active **F-SKU capacity** |
-| **Ex 02 · Lakehouse & Eventhouse** | [`00_generate_zava_retail_data.ipynb`](./notebooks/00_generate_zava_retail_data.ipynb)<br>[`01_load_zava_eventhouse_telemetry.ipynb`](./notebooks/01_load_zava_eventhouse_telemetry.ipynb) | Create schema-enabled **`Retail_Lakehouse`** (15 Delta tables in `dbo`) + **`Retail_Eventhouse`** KQL database (`forecasts`, `demand_signals`, `inventories`, `shipments`, `stores`) |
-| **Ex 03 · Retail Ontology** | [`02_create_zava_retail_ontology.ipynb`](./notebooks/02_create_zava_retail_ontology.ipynb) | Build **`Retail_Ontology`** and its backing **Fabric Graph** via Fabric REST API — binding core retail entities & relationships once |
-| **Ex 04 · Fabric Data Agent** | [`ai-instructions.md`](./data-agent/ai-instructions.md)<br>[`test-prompts.md`](./data-agent/test-prompts.md) | Create **`Retail_DataAgent`** grounded on `Retail_Ontology` with the official Microsoft retail instructions and run natural-language queries |
-| **Ex 05 · Operations Agent** | [`test-prompts.md`](./data-agent/test-prompts.md) + Cell 4 of `01_load_zava_eventhouse_telemetry.ipynb` | Configure **`Zava_Forecast_Ops_Agent`** monitoring `forecasts` in Eventhouse to fire **Critical / High Risk** low-confidence alerts into **Microsoft Teams** |
-
----
-
-## 15 Zava Retail Entities Created
-
-- **Master & Geography:** `regions`, `stores`, `warehouses`, `product_categories`, `products`, `customers`, `carriers`
-- **Transactions & Promotions:** `orders`, `order_lines`, `promotions`, `returns`
-- **Supply Chain & Real-Time Signals:** `inventories`, `shipments`, `demand_signals`, `forecasts`
+| **Ex 01 · Workspace** | Fabric Portal | Create **`ws-zava-retail-fabric-iq`** attached to active **Fabric F-SKU capacity** |
+| **Ex 02 · Lakehouse, Eventhouse & Data** | [`assets/retail_ontology_package.iq`](./assets/retail_ontology_package.iq)<br>[`assets/fabriciq_ontology_accelerator-0.1.0-py3-none-any.whl`](./assets/fabriciq_ontology_accelerator-0.1.0-py3-none-any.whl)<br>[`assets/Zava Black Friday Return Policy.docx`](./assets/Zava%20Black%20Friday%20Return%20Policy.docx)<br>[`notebooks/Generate Ontology Data.ipynb`](./notebooks/Generate%20Ontology%20Data.ipynb) | Create schema-enabled **`Retail_Lakehouse`** (`dbo`), upload the 3 assets to `Files/`, create **`Retail_Eventhouse`**, paste Query URI in Cell 3, and **Run all** → loads **15 `dbo.*` Delta tables (20,983 rows)** + **3 KQL tables (29,994 rows)** |
+| **Ex 03 · Retail Ontology** | [`notebooks/Create Ontology from Package.ipynb`](./notebooks/Create%20Ontology%20from%20Package.ipynb) | Build **`Retail_Ontology`** (15 entities, 24 relationships, static Lakehouse + time-series Eventhouse bindings on `Product`, `Inventory`, `Forecast`) and inspect **Product → Properties / Bindings / Graph view** |
+| **Ex 04 · Ontology Data Agent** | [`data-agent/ai-instructions-ontology.md`](./data-agent/ai-instructions-ontology.md)<br>[`data-agent/test-prompts.md`](./data-agent/test-prompts.md) | Create **`Ontology_DataAgent`**, attach `Retail_Ontology`, paste exact official instructions, **Publish**, and run all **5 official prompts** (verified top customer: `CUST000414` `$1,647.52`; lowest region: `REG000008` `$26,541.58`) |
+| **Ex 05 · Operations Agent & Teams** | [`data-agent/operations-agent-config.md`](./data-agent/operations-agent-config.md) | Create **`OperationsAgent`** + **`Inventory_Action`** + **`Forecast_Activator`** Power Automate Teams Flow → run KQL `.ingest inline` (`FCST000627` conf `0.10`, `FCST000626` conf `0.00`) → click **Yes** in Teams |
 
 ---
 
 ## Quick Demo Checklist
 
-1. Create schema-enabled Lakehouse **`Retail_Lakehouse`** → attach to `00_generate_zava_retail_data.ipynb` → **Run all**.
-2. Create Eventhouse **`Retail_Eventhouse`** → paste Query URI into `01_load_zava_eventhouse_telemetry.ipynb` → run **Cells 1–3** *(keep **Cell 4** ready to inject a live Critical low-confidence forecast anomaly during the demo)*.
-3. Attach `Retail_Lakehouse` to `02_create_zava_retail_ontology.ipynb` → **Run all** → wait for **`Retail_Ontology`** Graph build to reach **Ready**.
-4. Create & publish **`Retail_DataAgent`** using [`data-agent/ai-instructions.md`](./data-agent/ai-instructions.md) and test with [`data-agent/test-prompts.md`](./data-agent/test-prompts.md).
-5. Create **`Zava_Forecast_Ops_Agent`** using the business goal & rules in [`data-agent/test-prompts.md`](./data-agent/test-prompts.md), then run **Cell 4** to fire a live **Teams** alert.
+1. Open **`ws-zava-retail-fabric-iq`** → confirm **`Retail_Lakehouse`** has `Files/retail_ontology_package.iq`, `fabriciq_ontology_accelerator-0.1.0-py3-none-any.whl`, and `Zava Black Friday Return Policy.docx`.
+2. Create **`Retail_Eventhouse`** → copy **Query URI** from Eventhouse Details.
+3. Open **`Generate Ontology Data`** notebook → confirm `Retail_Lakehouse` attached → paste Query URI into Cell 3 → **Run all** (~4 min) → refresh `Retail_Lakehouse` Tables & `Retail_Eventhouse` KQL DB.
+4. Open **`Create Ontology from Package`** notebook → paste Query URI into Cell 2 → **Run all** (~2 min) → inspect **`Retail_Ontology`**.
+5. Create & publish **`Ontology_DataAgent`** using [`ai-instructions-ontology.md`](./data-agent/ai-instructions-ontology.md) and test prompts from [`test-prompts.md`](./data-agent/test-prompts.md).
+6. Configure **`OperationsAgent`** + **`Forecast_Activator`** Teams flow using [`operations-agent-config.md`](./data-agent/operations-agent-config.md), then run the `.ingest inline` KQL command to fire a live **Teams** alert!
 
 ---
 

@@ -37,7 +37,7 @@ FABRIC_SNAPSHOT = {
         {"sku": "PRD-PNT-03", "name": "Zava Nordic Slate Accent Paint 1Gal", "priceUSD": 46.99, "stock": 130, "promo": "Holiday Room Refresh 15% Off"},
     ],
     "customers": {
-        "Joe Miller": {"customerId": "CUST-1001", "loyaltyTier": "Platinum", "rewardPoints": 14850, "tierDiscountPct": 15.0}
+        "Joe": {"customerId": "CUST-10021", "loyaltyTier": "Platinum", "rewardPoints": 18450, "blackFridayDiscountPct": 32.40}
     },
     "stockoutRisks": [
         {"sku": "PRD-TLS-04", "name": "Zava ProDrill 20V Brushless Kit", "store": "STR-401 Boston Harbor", "availableStock": 11, "reorderPoint": 80, "forecastUnits": 260, "confidence": 0.54},
